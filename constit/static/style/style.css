@@ -9394,6 +9394,10 @@ header .phone button {
         height: auto !important;
     }
 
+    .osus-second-container .modify-height {
+        height: 460px !important;
+    }
+
     .osus-second-text.second-osus-container {
         width: 60%;
     }
@@ -9459,6 +9463,10 @@ header .phone button {
     .osus-second-container .second-osus {
         width: 520px !important;
         height: auto !important;
+    }
+
+    .osus-second-container .modify-height {
+        height: 530px !important;
     }
 
     .osus-second-text.second-osus-container {
