@@ -1362,6 +1362,12 @@ def infograph_detail(request, slug):
             'date': '17 نوفمبر 2026',
             'image': 'imgs/human_development_index_in_denmark.webp',
         },
+        "How_has_Germany_enhanced_the_quality_of_economic_opportunities": {
+            'slug': 'How_has_Germany_enhanced_the_quality_of_economic_opportunities',
+            'title': 'كيف عززت ألمانيا جودة الفرص الاقتصادية؟',
+            'date': '28 نوفمبر 2026',
+            'image': 'imgs/how_has_germany_enhanced_the_quality_of_economic_opportunities.webp',
+        },
     } 
 
     detail = data.get(slug)
