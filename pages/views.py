@@ -82,6 +82,12 @@ def view_osus_sixth_content(requst):
 def index(request):
     videos = [
         {
+            "url": "/studies/30/",
+            "video": "DGTyAOczdPo",
+            "date": "2026-11-28",
+            "subject": "كيف أصبحت أمريكا القوة الاقتصادية الأولى في العالم؟ السر وراء الهيمنة الاقتصادية!"
+        },
+        {
             "url": "/studies/29/",
             "video": "Dg_huWI9H1A",
             "date": "2026-11-15",
@@ -92,12 +98,6 @@ def index(request):
             "video": "x3Cr1UPkV2o",
             "date": "2026-10-17",
             "subject": "كيف تحولت كوريا الجنوبية من الفقر إلى قوة صناعية عالمية؟ | أسرار النهضة"
-        },
-        {
-            "url": "/studies/27/",
-            "video": "hfFEUfDu6No",
-            "date": "2026-9-28",
-            "subject": "كيف حوّلت فونتيرا الحليب إلى صناعة بمليارات الدولارات؟ | قصة نجاح نيوزيلندية مذهلة"
         },
     ]
 
@@ -1549,6 +1549,13 @@ def motion_graphics(request):
 
     videos = [
         {
+            "url": "/studies/30/",
+            "video": "https://youtu.be/DGTyAOczdPo",
+            "date": "2026-11-28",
+            "subject": "كيف أصبحت أمريكا القوة الاقتصادية الأولى في العالم؟ السر وراء الهيمنة الاقتصادية!",
+            "category": "economy_and_development"
+        },
+        {
             "url": "/studies/29/",
             "video": "https://youtu.be/Dg_huWI9H1A",
             "date": "2026-11-15",
@@ -1895,6 +1902,12 @@ def search(request):
 
     
     videos = [
+        {
+            "url": "/studies/30/",
+            "video": "https://youtu.be/DGTyAOczdPo",
+            "date": "2026-11-28",
+            "subject": "كيف أصبحت أمريكا القوة الاقتصادية الأولى في العالم؟ السر وراء الهيمنة الاقتصادية!"
+        },
         {
             "url": "/studies/29/",
             "video": "https://youtu.be/Dg_huWI9H1A",
