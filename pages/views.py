@@ -1368,6 +1368,12 @@ def infograph_detail(request, slug):
             'date': '28 نوفمبر 2026',
             'image': 'imgs/how_has_germany_enhanced_the_quality_of_economic_opportunities.webp',
         },
+        "Government_Effectiveness_Index_in_Switzerland": {
+            'slug': 'Government_Effectiveness_Index_in_Switzerland',
+            'title': 'مؤشر فعالية الحكومة في سويسرا',
+            'date': '29 نوفمبر 2026',
+            'image': 'imgs/government_effectiveness_index_in_switzerland.webp',
+        },
     } 
 
     detail = data.get(slug)
