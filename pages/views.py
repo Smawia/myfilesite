@@ -62,6 +62,9 @@ def download_or_view_fifth_ossus(request):
 def download_or_view_sixth_ossus(request):
     return serve_pdf(request, 'Osus-(Vol.2)-06.pdf')
 
+def download_or_view_seventh_ossus(request):
+    return serve_pdf(request, 'Osus-(Vol.2)-07.pdf')
+
 def view_osus_content(requst):
     return serve_pdf(requst, 'osus-2025-03-issue-contents.pdf')
 def view_osus_second_content(requst):
@@ -78,6 +81,9 @@ def view_osus_fifth_content(requst):
 
 def view_osus_sixth_content(requst):
     return serve_pdf(requst, 'sixth-osus-2026-8-issue-contents.pdf')
+
+def view_osus_seventh_content(requst):
+    return serve_pdf(requst, 'seventh-osus-2026-12-issue-contents.pdf')
 
 def index(request):
     videos = [

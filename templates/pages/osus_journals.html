@@ -182,7 +182,31 @@
             <!-- ===================== -->
             <div class="tab-pane" id="volume2">
 
-                
+                <h3 id="issue7">العدد السابع</h3>
+                <div class="osus-second-container">
+                    <img src="{% static 'imgs/seventh.jpeg' %}" alt="second-osus" class="second-osus modify-height">
+                    <div class="osus-second-text second-osus-container">
+                        <p>
+                            يقدّم العدد السابع من دورية أسس مجموعةً من الدراسات والبحوث العلمية التي تتناول قضايا محورية
+                            في مسارات التنمية والإصلاح المؤسسي والتحولات الاقتصادية والاجتماعية في اليمن. ويسلط الضوء
+                            على موضوعات متنوعة، تشمل تطور أنظمة الدفع الإلكتروني وانعكاساتها على التطور المالي، وتحليل
+                            الوضع الصحي في اليمن، ودور التكامل بين الحوكمة والتنمية المستدامة في تعزيز كفاءة الأداء
+                            المؤسسي، إلى جانب إدارة المبيدات في ضوء التجارب الدولية، واستعراض إسهامات أبي الأسود الدؤلي.
+                            كما يضم العدد خلاصات ومراجعات فكرية لكتب ودراسات تتناول بناء المؤسسات في الدول الضعيفة،
+                            والعلاقة بين الثروة والفقر والحرية. ويأتي هذا التنوع تأكيدًا لاهتمام الدورية بتقديم معرفة
+                            علمية رصينة تسهم في فهم التحديات الراهنة واستكشاف مسارات الإصلاح والتنمية.
+                        </p>
+                        <div class="osus-links">
+                            <a href="{% url 'osus-seventh-content' %}?action=view" target="_blank">محتويات العدد</a>
+                            <a href="{% url 'download_or_view_seventh_ossus' %}?action=view" target="_blank">قراءة
+                                العدد</a>
+                            <a href="{% url 'download_or_view_seventh_ossus' %}?action=download" target="_blank">تحميل
+                                العدد
+                                PDF</a>
+                        </div>
+                    </div>
+                </div>
+
                 <h3 id="issue6">العدد السادس</h3>
                 <div class="osus-second-container">
                     <img src="{% static 'imgs/sixth-issue-post.jpeg' %}" alt="second-osus" class="second-osus modify-height">
@@ -323,7 +347,7 @@ tabs.forEach(tab => {
 
             if (element) {
 
-                const headerHeight = 150;
+                const headerHeight = 100;
 
                 const y = element.getBoundingClientRect().top + window.pageYOffset - headerHeight;
 
