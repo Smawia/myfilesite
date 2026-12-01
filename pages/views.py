@@ -1380,6 +1380,12 @@ def infograph_detail(request, slug):
             'date': '29 نوفمبر 2026',
             'image': 'imgs/government_effectiveness_index_in_switzerland.webp',
         },
+        "Political_Stability_Index_in_Finland": {
+            'slug': 'Political_Stability_Index_in_Finland',
+            'title': 'مؤشر الاستقرار السياسي في فنلندا',
+            'date': '1 ديسمبر 2026',
+            'image': 'imgs/political_stability_index_in_finland.webp',
+        },
     } 
 
     detail = data.get(slug)

@@ -1,6 +1,13 @@
 [   
     
     {
+        "title": "مؤشر الاستقرار السياسي في فنلندا",
+        "slug": "Political_Stability_Index_in_Finland",
+        "image": "imgs/political_stability_index_in_finland.webp",
+        "category": "politics_and_international_relations",
+        "date": "1 ديسمبر 2026"
+    },
+    {
         "title": "مؤشر فعالية الحكومة في سويسرا",
         "slug": "Government_Effectiveness_Index_in_Switzerland",
         "image": "imgs/government_effectiveness_index_in_switzerland.webp",
