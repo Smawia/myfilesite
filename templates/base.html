@@ -1,6 +1,6 @@
 {% load static %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar">
 
 <head>
     <meta charset="UTF-8">
@@ -15,6 +15,7 @@
     <meta name="googlebot" content="index, follow">
     {% endblock %}
 
+
     <!-- <meta name="googlebot" content="index, follow"> -->
 
     <meta name="theme-color" content="default" />
@@ -24,16 +25,16 @@
             "@context": "https://schema.org",
             "@type": "WebSite",
             "name": "المركز التأسيسي للدراسات والبحوث",
-            "url": "http://csr-yemen.com/",
+            "url": "https://csr-yemen.com/",
             "potentialAction": {
                 "@type": "SearchAction",
-                "target": "http://csr-yemen.com/search?q={search_term_string}",
+                "target": "https://csr-yemen.com/search?q={search_term_string}",
                 "query-input": "required name=search_term_string"
             }
         }
     </script>
     <!-- markup for facebook -->
-    <meta property="og:url" content="http://csr-yemen.com" />
+    <meta property="og:url" content="https://csr-yemen.com" />
     <meta property="og:site_name" content="المركز التأسيسي للدراسات والبحوث" />
     <meta property="og:description" content="المركز التأسيسي للدراسات والبحوث" />
 
@@ -44,7 +45,8 @@
 
     <!-- <link rel="preload" href="{% static 'style/all.min.css' %}?v={{ static_version }}" as="style" onload="this.onload=null;this.rel='stylesheet'"> -->
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css">
-    <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lite-youtube-embed/src/lite-yt-embed.css" />
 
 
@@ -80,19 +82,6 @@
     <script src="https://www.youtube.com/iframe_api"></script>
 
     <script src="{% static 'JS/js.js' %}?v={{ static_version }}" defer></script>
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "المركز التأسيسي للدراسات والبحوث",
-            "url": "http://csr-yemen.com/",
-            "potentialAction": {
-                "@type": "SearchAction",
-                "target": "http://csr-yemen.com/search?q={search_term_string}",
-                "query-input": "required name=search_term_string"
-            }
-        }
-        </script>
 </body>
 
 </html>
