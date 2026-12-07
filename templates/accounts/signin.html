@@ -1,4 +1,9 @@
 {% extends 'base.html' %}
+{% block robots %}
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="googlebot" content="noindex, nofollow">
+{% endblock %}
+
 {% block title %}| تسجيل الدخول{% endblock %}
 
 {% block content %}
