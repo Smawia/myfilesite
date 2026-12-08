@@ -1392,6 +1392,12 @@ def infograph_detail(request, slug):
             'date': '7 ديسمبر 2026',
             'image': 'imgs/networked_readiness_index_in_the_netherlands.webp',
         },
+        "From_the_Bureaucratic_State_to_the_Agile_State": {
+            'slug': 'From_the_Bureaucratic_State_to_the_Agile_State',
+            'title': 'من الدولة البيروقراطية إلى الدولة الرشيقة، كيف تصنع الحكومة الكفؤة اقتصادًا منتجًا؟',
+            'date': '8 ديسمبر 2026',
+            'image': 'imgs/from_the_bureaucratic_state_to_the_agile_state.webp',
+        },
     } 
 
     detail = data.get(slug)
