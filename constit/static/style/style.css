@@ -9790,7 +9790,7 @@ header .phone button {
 
     .studies-card.infograph-card {
         width: 100% !important;
-        height: 420px;
+        /* height: 420px; */
         margin-bottom: 15px !important;
     }
 
