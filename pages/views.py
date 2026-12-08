@@ -1409,7 +1409,7 @@ def infograph_detail(request, slug):
 
     
 def error_404(request,exception):
-    return render(request,'pages/404_error.html')
+    return render(request,'pages/404_error.html', status=404)
 
 
 def journal_studies(request):
