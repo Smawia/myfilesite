@@ -34,7 +34,6 @@
         }
     </script>
     <!-- markup for facebook -->
-    <meta property="og:url" content="https://csr-yemen.com" />
     <meta property="og:site_name" content="المركز التأسيسي للدراسات والبحوث" />
     <meta property="og:description" content="المركز التأسيسي للدراسات والبحوث" />
 
@@ -64,6 +63,7 @@
 
     <title>المركز التأسيسي للدراسات والبحوث {% block title %}{% endblock %}</title>
     {% block meta_og %}{% endblock %}
+    <link rel="canonical" href="https://csr-yemen.com{{ request.path }}">
     <link rel="icon" href="/favicon.ico">
     <link rel="icon" type="image/x-icon" href="{% static 'imgs/icon.ico' %}">
 </head>
