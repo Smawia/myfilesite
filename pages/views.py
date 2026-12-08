@@ -1386,6 +1386,12 @@ def infograph_detail(request, slug):
             'date': '1 ديسمبر 2026',
             'image': 'imgs/political_stability_index_in_finland.webp',
         },
+        "Networked_Readiness_Index_in_the_Netherlands": {
+            'slug': 'Networked_Readiness_Index_in_the_Netherlands',
+            'title': 'مؤشر الجاهزية الشبكية (الرقمية) في هولندا',
+            'date': '7 ديسمبر 2026',
+            'image': 'imgs/networked_readiness_index_in_the_netherlands.webp',
+        },
     } 
 
     detail = data.get(slug)

@@ -480,16 +480,6 @@
                     </div>
                 </a>
             </div>
-            <!-- <div class="slide journalImage">
-                <img src="{% static 'imgs/New_Slider.png' %}" alt="">
-                <a href="{% url 'osus' %}">
-                    <div class="slide-full-inf">
-                        <h2>دورية أُســـس</h2>
-                        <span><span style="display: inline;">8 </span>مارس 2025
-                        </span>
-                    </div>
-                </a>
-            </div> -->
             <div class="slide journalImage">
                 <img data-mobile="{% static 'imgs/seventh_index_phone.jpeg' %}"
                 data-desktop="{% static 'imgs/seventh_index.jpeg' %}" 
@@ -721,6 +711,11 @@
         
         <div class="swiper-wrapper">
             <div class="swiper-slide">
+                <a href="{% url 'infograph_detail' 'Networked_Readiness_Index_in_the_Netherlands' %}">
+                    <img src="{% static 'imgs/networked_readiness_index_in_the_netherlands-index.jpg' %}" alt="">
+                </a>
+            </div>
+            <div class="swiper-slide">
                 <a href="{% url 'infograph_detail' 'Political_Stability_Index_in_Finland' %}">
                     <img src="{% static 'imgs/political_stability_index_in_finland-index.jpg' %}" alt="">
                 </a>
@@ -748,11 +743,6 @@
             <div class="swiper-slide">
                 <a href="{% url 'infograph_detail' 'Regulatory_Quality_Index_in_Singapore' %}">
                     <img src="{% static 'imgs/regulatory_quality_index_in_singapore.webp' %}" alt="">
-                </a>
-            </div>
-            <div class="swiper-slide">
-                <a href="{% url 'infograph_detail' 'Who_possesses_wealth' %}">
-                    <img src="{% static 'imgs/who_possesses_wealth-index.jpg' %}" alt="">
                 </a>
             </div>
         </div>
