@@ -2323,28 +2323,33 @@ table thead td {
     line-height: 1.6;
 }
 
-
-.cretiria .one h3 {
-    font-family: "Noto Kufi Arabic", sans-serif;
+.cretiria .note {
+    font-weight: bold;
+    background: #80808066;
+    padding: 10px;
+    border-radius: 10px;
+}
+/* .cretiria .one h3 { */
+    /* font-family: "Noto Kufi Arabic", sans-serif;
     font-weight: var(--font-bold);
     margin: 20px 0;
     font-size: 30px;
     border: 2px solid white;
-    border-radius: 10px;
+    border-radius: 10px; */
     /* background-color: ; */
-    color: white;
+    /* color: white;
     background-color: var(--fourth-color);
     text-align: center;
     width: fit-content;
-    width: intrinsic;
+    width: intrinsic; */
     /* Safari/WebKit uses a non-standard name */
-    width: -moz-max-content;
+    /* width: -moz-max-content; */
     /* Firefox/Gecko */
-    width: -webkit-max-content;
+    /* width: -webkit-max-content; */
     /* Chrome */
-    padding: 10px 12px !important;
+    /* padding: 10px 12px !important; */
 
-}
+/* } */
 
 .cretiria ul,
 .cretiria ol {
@@ -2362,17 +2367,26 @@ table thead td {
         padding: 20px;
     }
     .cretiria p {
-        font-size: 14px;
+        font-size: 15px;
         margin-bottom: 0;
         text-align: justify;
     }
 
+    .cretiria ul li {
+        font-size: 15px;
+    }
+
     .cretiria h1 {
-        font-size: 14px;
+        font-size: 18px;
         width: fit-content;
         text-align: center;
         margin-bottom: 0;
         line-height: 1.6;
+    }
+
+    .cretiria h2 {
+        font-size: 17px;
+        font-weight: bold;
     }
 
     .cretiria .one h3 {
@@ -2410,18 +2424,27 @@ table thead td {
 
 @media (min-width: 575px) {
     .cretiria p {
-        font-size: 16px;
+        font-size: 17px;
         text-align: justify;
     }
 
+    .cretiria ul li {
+        font-size: 17px;
+    }
+
     .cretiria h1 {
-        font-size: 18px;
+        font-size: 20px;
         margin-bottom: 0;
     }
 
     .cretiria .one h3 {
         font-size: 18px;
         text-align: start;
+    }
+
+    .cretiria h2 {
+        font-size: 19px;
+        font-weight: bold;
     }
 
     .cretiria h4 {
@@ -2443,10 +2466,19 @@ table thead td {
 
 @media (min-width: 768px) {
     .cretiria p {
-        font-size: 16px;
+        font-size: 18px;
+    }
+
+    .cretiria ul li {
+        font-size: 18px;
     }
 
     .cretiria h1 {
+        font-size: 21px;
+        text-align: start;
+    }
+
+    .cretiria h2 {
         font-size: 20px;
         text-align: start;
     }
@@ -2470,12 +2502,26 @@ table thead td {
 
 @media (min-width: 992px) {
     .cretiria p {
-        font-size: 18px;
+        font-size: 20px;
         text-align: justify;
+    }
+
+    .cretiria ul li {
+        font-size: 20px;
     }
 
     .cretiria h1 {
         font-size: 22px;
+        text-align: start;
+    }
+
+    .cretiria h2 {
+        font-size: 21px;
+        text-align: start;
+    }
+
+    .cretiria h3 {
+        font-size: 20px;
         text-align: start;
     }
 
@@ -10628,6 +10674,11 @@ tr._idGenTableRowColumn-52 {
     font-weight: var(--font-bold);
     color: #00a79e;
     line-height: 1.4;
+}
+
+.Heading-2 {
+    font-family: "Noto Kufi Arabic", sans-serif;
+    font-weight: var(--font-bold);
 }
 
 .Heading-3 {
