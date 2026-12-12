@@ -1463,6 +1463,10 @@ def journal_studies(request):
         {'subject': 'التخطيط الحضري في اليمن في ضوء التجارب العالمية', 'url': 'UrbanPlanningInYemenInLightofGlobalExperiences', 'image': 'imgs/urban_planning_in_yemen-index.jpg', 'date': '1 أغسطس 2026'}, 
     ]
     
+    issue_seven = [
+        {'subject': 'أنظمة الدفع الإلكتروني والتطور المالي في اليمن', 'url': 'ElectronicPaymentSystemsAndFinancialDevelopmentInYemen', 'image': 'imgs/yemen_digital_payment_growth-index.jpg', 'date': '1 ديسمبر 2026'}, 
+    ]
+    
 
     context = {
         'issue_one': issue_one,
@@ -1471,6 +1475,7 @@ def journal_studies(request):
         'issue_four': issue_four,
         'issue_five': issue_five,
         'issue_six': issue_six,
+        'issue_seven': issue_seven,
     }
     return render(request,'pages/journal_studies.html',context)
 
@@ -1572,6 +1577,10 @@ def consumer_culture_and_its_economic_repercussions(request):
 
 def urban_planning_in_yemen_in_light_of_global_experiences(request):
     return render(request, 'pages/urban_planning_in_yemen_in_light_of_global_experiences.html')
+
+# issue_seven
+def electronic_payment_systems_and_financial_development_in_yemen(request):
+    return render(request, 'pages/electronic_payment_systems_and_financial_development_in_yemen.html')
 
 def motion_graphics(request):
     content_type = request.GET.get("type", "all")

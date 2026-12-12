@@ -608,6 +608,10 @@ header img {
         max-width: 26px;
         max-height: 20px;
     }
+
+    .modify-margin-top {
+        margin-top: 20px !important;
+    }
 }
 
 /* end header */
@@ -6283,6 +6287,10 @@ input {
     .slide-full-inf span.pub {
         margin-right: -10px;
     }
+
+    .show-references, .refrences, .nested-ref {
+        max-width: 100%;
+    }
 }
 
 @media (min-width: 768px) {
@@ -8784,6 +8792,10 @@ ul .aside-nested-list {
     color: var(--fourth-color);
 }
 
+.two-pub {
+    display: block;
+}
+
 .special-title {
     font-size: 20px;
 }
@@ -8875,6 +8887,10 @@ ul .aside-nested-list {
         font-size: 14px;
         margin-bottom: 20px !important;
         display: block;
+    }
+
+    .two-pub {
+        margin-bottom: 10px !important;
     }
 
     .special-title {
@@ -13319,7 +13335,7 @@ body.dark-mode .study-info-show {
  
 @media (min-width:1280px) {
     .show-all-studies .show-cards-number img{
-        max-height: 195px !important ;
+        max-height: 200px !important ;
     }
 
     .show-all-studies .show-cards-number {
@@ -15549,4 +15565,55 @@ body.dark-mode .study-info-show {
             margin-bottom: 10px;
             margin-top: 15px;
         }  
+    }
+
+
+    /* study-7-1 */
+    .study-7-1 col._idGenTableRowColumn-1 {
+	    width:82px;
+    }
+    .study-7-1 col._idGenTableRowColumn-2 {
+        width:170px;
+    }
+    .study-7-1 col._idGenTableRowColumn-3 {
+    	width:172px;
+    }
+    .study-7-1 col._idGenTableRowColumn-6 {
+        width:20px;
+    }
+    .study-7-1 col._idGenTableRowColumn-7 {
+        width:141px;
+    }
+    .study-7-1 col._idGenTableRowColumn-8 {
+        width:54px;
+    }
+    .study-7-1 col._idGenTableRowColumn-9 {
+        width:65px;
+    }
+    .study-7-1 col._idGenTableRowColumn-10 {
+	width:74px;
+    }
+    .study-7-1 col._idGenTableRowColumn-11 {
+        width:200px;
+    }
+    .study-7-1 col._idGenTableRowColumn-12 {
+        width:126px;
+    }
+    .study-7-1 col._idGenTableRowColumn-13 {
+        width:71px;
+    }
+    .study-7-1 col._idGenTableRowColumn-14 {
+        width:252px;
+    }
+    .study-7-1 col._idGenTableRowColumn-15 {
+        width:85px;
+    }
+    .study-7-1 col._idGenTableRowColumn-17 {
+        width:107px;
+    }
+    .study-7-1 col._idGenTableRowColumn-18 {
+        width:206px;
+    }
+    .study-7-1 col._idGenTableRowColumn-19 {
+        width:94px;
     }
