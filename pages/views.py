@@ -1401,8 +1401,14 @@ def infograph_detail(request, slug):
         "How_has_technology_become_a_driver_of_economic_growth": {
             'slug': 'How_has_technology_become_a_driver_of_economic_growth',
             'title': 'كيف أصبحت التكنولوجيا محركًا للنمو الاقتصادي؟',
-            'date': '13 ديسمبر 2026',
+            'date': '12 ديسمبر 2026',
             'image': 'imgs/how_has_technology_become_a_driver_of_economic_growth.webp',
+        },
+        "The_10_Best_Countries_for_Work_Life_Balance_in_2025": {
+            'slug': 'The_10_Best_Countries_for_Work_Life_Balance_in_2025',
+            'title': 'أفضل 10 دول لتحقيق التوازن بين العمل والحياة في 2025م',
+            'date': '13 ديسمبر 2026',
+            'image': 'imgs/the_10_best_countries_for_work_life_balance_in_2025.webp',
         },
     } 
 
