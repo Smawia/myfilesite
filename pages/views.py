@@ -1398,6 +1398,12 @@ def infograph_detail(request, slug):
             'date': '8 ديسمبر 2026',
             'image': 'imgs/from_the_bureaucratic_state_to_the_agile_state.webp',
         },
+        "How_has_technology_become_a_driver_of_economic_growth": {
+            'slug': 'How_has_technology_become_a_driver_of_economic_growth',
+            'title': 'كيف أصبحت التكنولوجيا محركًا للنمو الاقتصادي؟',
+            'date': '13 ديسمبر 2026',
+            'image': 'imgs/how_has_technology_become_a_driver_of_economic_growth.webp',
+        },
     } 
 
     detail = data.get(slug)
