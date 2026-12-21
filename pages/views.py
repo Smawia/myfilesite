@@ -88,6 +88,12 @@ def view_osus_seventh_content(requst):
 def index(request):
     videos = [
         {
+            "url": "/studies/31/",
+            "video": "vj6Lhgzd3vU",
+            "date": "2026-12-21",
+            "subject": "كيف تحوّلت فيتنام من الفقر والمجاعة إلى قوة اقتصادية؟ قصة نهضة مذهلة!"
+        },
+        {
             "url": "/studies/30/",
             "video": "DGTyAOczdPo",
             "date": "2026-11-28",
@@ -98,12 +104,6 @@ def index(request):
             "video": "Dg_huWI9H1A",
             "date": "2026-11-15",
             "subject": "من الإبادة الجماعية إلى النهضة الاقتصادية.. كيف تغيرت رواندا؟"
-        },
-        {
-            "url": "/studies/28/",
-            "video": "x3Cr1UPkV2o",
-            "date": "2026-10-17",
-            "subject": "كيف تحولت كوريا الجنوبية من الفقر إلى قوة صناعية عالمية؟ | أسرار النهضة"
         },
     ]
 
@@ -1604,6 +1604,13 @@ def motion_graphics(request):
 
     videos = [
         {
+            "url": "/studies/31/",
+            "video": "https://youtu.be/vj6Lhgzd3vU",
+            "date": "2026-12-21",
+            "subject": "كيف تحوّلت فيتنام من الفقر والمجاعة إلى قوة اقتصادية؟ قصة نهضة مذهلة!",
+            "category": "economy_and_development"
+        },
+        {
             "url": "/studies/30/",
             "video": "https://youtu.be/DGTyAOczdPo",
             "date": "2026-11-28",
@@ -1957,6 +1964,12 @@ def search(request):
 
     
     videos = [
+        {
+            "url": "/studies/31/",
+            "video": "https://youtu.be/vj6Lhgzd3vU",
+            "date": "2026-12-21",
+            "subject": "كيف تحوّلت فيتنام من الفقر والمجاعة إلى قوة اقتصادية؟ قصة نهضة مذهلة!"
+        },
         {
             "url": "/studies/30/",
             "video": "https://youtu.be/DGTyAOczdPo",
