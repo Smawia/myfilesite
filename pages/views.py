@@ -1477,6 +1477,7 @@ def journal_studies(request):
     
     issue_seven = [
         {'subject': 'أنظمة الدفع الإلكتروني والتطور المالي في اليمن', 'url': 'ElectronicPaymentSystemsAndFinancialDevelopmentInYemen', 'image': 'imgs/yemen_digital_payment_growth-index.jpg', 'date': '1 ديسمبر 2026'}, 
+        {'subject': 'الوضع الصحي في اليمن', 'url': 'HealthSituationInYemen', 'image': 'imgs/health_situation_in_yemen-index.jpg', 'date': '1 ديسمبر 2026'}, 
     ]
     
 
@@ -1593,6 +1594,9 @@ def urban_planning_in_yemen_in_light_of_global_experiences(request):
 # issue_seven
 def electronic_payment_systems_and_financial_development_in_yemen(request):
     return render(request, 'pages/electronic_payment_systems_and_financial_development_in_yemen.html')
+
+def health_situation_in_yemen(request):
+    return render(request, 'pages/health_situation_in_yemen.html')
 
 def motion_graphics(request):
     content_type = request.GET.get("type", "all")

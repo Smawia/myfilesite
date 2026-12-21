@@ -1,0 +1,2223 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}| الوضع الصحي في اليمن{% endblock %}
+{% block meta_og %}
+<meta name="description" content="تفاصيل حول الوضع الصحي في اليمن">
+<meta property="og:title" content="الوضع الصحي في اليمن">
+<meta property="og:description" content="تفاصيل حول الوضع الصحي في اليمن">
+<meta property="og:image" content="https://csr-yemen.com/static/imgs/health_situation_in_yemen.webp">
+<meta property="og:url" content="https://csr-yemen.com/journals/osus/articles/HealthSituationInYemen">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الوضع الصحي في اليمن">
+<meta name="twitter:description" content="تفاصيل حول الوضع الصحي في اليمن">
+<meta name="twitter:image" content="https://csr-yemen.com/static/imgs/health_situation_in_yemen.webp">
+{% endblock %}
+{% block content %}
+<div class="container articles">
+    <div id="progress-container"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 5px; background: #f0f0f0; z-index: 9999;">
+        <div id="progress-bar" style="height: 100%; width: 0%; background: #C79C6F;"></div>
+    </div>
+    <div class="top-of-study">
+        <a href="{% url 'index' %}">الرئيسية</a> <span class="first-pipe"> | </span> <a
+            href="{% url 'journal_studies' %}">دراسات أُسس</a> <span class="first-pipe"> | </span> <span> الوضع الصحي في
+            اليمن</span>
+    </div>
+
+    <div class="studies-flex">
+        <div class="first-page">
+
+            <a href="#img-id" class="hidden-row"><i class="fa-solid fa-arrow-up-long"></i></a>
+            <p class="p-img">الوضع الصحي في اليمن</p>
+            <p class="p-img2">قراءة تحليلية للواقع والتحديات المعاصرة ومقارنتها بالتجارب العالمية الرائدة</p>
+            <div class="date-info">
+                <span>1 ديسمبر 2026
+                </span>
+            </div>
+            <span class="pub two-pub">د. لينا محمد أحمد عبدالجبار العبسي</span>
+            <div class="controls">
+                <div class="studies-social">
+                    <div class="studies-social2">
+                        <div class="twitter">
+                            <a href="https://twitter.com/intent/tweet?text={{ 'الوضع الصحي في اليمن'|urlencode }}&url={{ request.build_absolute_uri|urlencode }}"
+                                target="_blank">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                        <div class="whats">
+                            <a href="https://wa.me/?text={{ 'الوضع الصحي في اليمن'|urlencode }}%20{{ request.build_absolute_uri|urlencode }}"
+                                target="_blank">
+                                <i class="fa-brands fa-whatsapp foot-i"></i>
+                            </a>
+                        </div>
+                        <div class="telegram">
+                            <a href="https://t.me/share/url?url={{ request.build_absolute_uri|urlencode }}&text={{ 'الوضع الصحي في اليمن'|urlencode }}"
+                                target="_blank">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+
+                        </div>
+                        <div class="face-book">
+                            <a href="https://www.facebook.com/sharer/sharer.php?u={{ request.build_absolute_uri|urlencode }}"
+                                target="_blank">
+                                <i class="fa-brands fa-facebook foot-i"></i>
+                            </a>
+                        </div>
+                        <div class="pdf-download">
+                            <a href="{% url 'download_pdf'  'Osus-(Vol.2)-07-2.pdf'%}" download
+                                class="pdf-download-btn">
+                                <i class="fas fa-print"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="studies-controls">
+                    <!-- <i class="fa-solid fa-print"></i> -->
+                    <button id="increaseFont"><img src="{% static 'imgs/Zoom_IN.svg' %}" alt=""></button>
+                    <button id="decreaseFont"><img src="{% static 'imgs/Zoom_OUT.svg' %}" alt=""></button>
+                </div>
+
+            </div>
+            <img src="{% static 'imgs/health_situation_in_yemen.webp' %}" alt="" id="img-id">
+            <div class="full-text study-7-2">
+                <h2>الملخص</h2>
+                <p>يهدف هذا البحث إلى إجراء تحليل للوضع الصحي في اليمن من خلال قراءة المؤشرات الصحية وتشخيص التحديات
+                    الراهنة التي تواجه النظام الصحي، مع الاستفادة من التجارب العالمية الرائدة في تطوير خدمات الرعاية
+                    الصحية. اعتمد البحث على المنهج الوصفي التحليلي لتحليل المؤشرات والتحديات، والمنهج المقارن لدراسة
+                    تجارب كل من تايوان، وكوريا الجنوبية، وسويسرا، إلى جانب الأسلوب الإحصائي في تحليل البيانات الواردة في
+                    التقارير المحلية والدولية. وقد توصل البحث إلى أن القطاع الصحي في اليمن يشهد تدهورًا ملحوظًا في مستوى
+                    الخدمات الأساسية نتيجةً لاستمرار الصراع، وضعف البنية التحتية، ونقص الموارد البشرية والمادية
+                    والمالية، وانتشار الأمراض والأوبئة، وارتفاع معدلات وفيات الأمهات والأطفال. علاوةً على ذلك، أظهرت
+                    المقارنة مع التجارب الدولية أن تحسين الوضع الصحي في اليمن يتطلب وقف الحرب وإرساء الأمن والاستقرار،
+                    إلى جانب إعادة تأهيل البنية التحتية الصحية، وتعزيز القدرات المؤسسية، وتنمية الكوادر الصحية، وتوفير
+                    التمويل المستدام، بما يسهم في بناء نظام صحي أكثر كفاءة وقدرة على تلبية احتياجات السكان.
+                </p>
+                <p><strong>الكلمات المفتاحية: </strong>الوضع الصحي، الخدمات الصحية، الأمراض، التنمية، اليمن.</p>
+
+
+                <p dir="ltr" lang="en-US" class="abstract">Abstract</p>
+                <p dir="ltr" lang="en-US">This study aims to analyze the health situation in Yemen by examining health
+                    indicators and identifying current challenges facing the health system, in addition to benefiting
+                    from successful global experiences in healthcare development. The study uses the
+                    descriptive-analytical approach to analyze the indicators and challenges, the comparative approach
+                    to examine the healthcare systems of Taiwan, South Korea, and Switzerland, as well as the
+                    statistical approach to analyze data obtained from national and international reports.
+                </P>
+                <p dir="ltr" lang="en-US">The findings reveal that Yemen’s health sector is experiencing significant
+                    deterioration in providing essential healthcare services due to the prolonged conflict, weakened
+                    infrastructure, shortages of human and financial resources, the spread of infectious diseases and
+                    epidemics, and high maternal and child mortality rates. The comparative analysis further indicates
+                    that improving Yemen›s healthcare system requires an immediate end to the conflict and the
+                    restoration of security and stability, along with rehabilitating of health infrastructure,
+                    strengthening institutional capacity, developing the healthcare workforce, and ensuring sustainable
+                    financing to build a more efficient and resilient health system capable of meeting the population›s
+                    healthcare needs.
+                </p>
+                <p dir="ltr" lang="en-US"><strong>Keywords:</strong> Health Status, Healthcare Services, Diseases,
+                    Development, Yemen.</p>
+
+
+                <h2>1. الإطار العام للبحث</h2>
+                <h3 class="Heading-3">1-1. المقدمة</h3>
+                <p>تُشكل الرعاية الصحية أحد المؤشرات الأساسية لقياس التقدم نحو تحقيق التنمية المستدامة، بل وتُعد من أبرز
+                    ركائزها وأهدافها الأساسية، وذلك نظرًا لارتباطها المباشر بجودة حياة الإنسان وقدرته على الإنتاج
+                    والإسهام في التنمية. لقد حددت قمة التنمية المستدامة لعام 2015م، التي انعقدت في مقر الأمم المتحدة،
+                    الهدف الثالث من أهداف التنمية المستدامة والذي نص على ضرورة ضمان تمتع الجميع بأنماط عيش صحية وتعزيز
+                    الرفاهية لجميع الأعمار، كما أكد الهدف السادس على ضرورة ضمان توافر المياه وخدمات الصرف الصحي للجميع
+                    وإدارتها بشكل مستدام (United Nations, 2015, p.14).
+                </p>
+                <p>إن إدراج هذه الأهداف في وثيقة دولية ذات أهمية كبرى يعكس بوضوح المكانة المحورية للقطاع الصحي في أجندة
+                    التنمية العالمية، حيث لم يعد الهدف مقتصرًا على توفير الخدمات الصحية الأساسية فقط، بل تجاوز ذلك نحو
+                    تحقيق مفهوم أوسع يتمثل في الرفاه الصحي الشامل لجميع الفئات العمرية. يؤكد هذا التوجه على أن الصحة لم
+                    تعد قطاعًا خدميًا فحسب، بل أصبحت عنصرًا استراتيجيًا يرتبط بشكل وثيق بالتنمية الاقتصادية والاجتماعية.
+                </p>
+                <p>ومن هذا المنطلق، تبرز أهمية القطاع الصحي باعتباره أحد القطاعات الحيوية والحساسة في أي مجتمع، فهو
+                    المسؤول الأول عن الحفاظ على صحة الأفراد وحمايتهم من الأمراض، وهؤلاء الأفراد يمثلون في الوقت ذاته
+                    القوة البشرية والمحرك الأساسي لعمليات التنمية بمختلف أشكالها. فكلما كان القطاع الصحي أكثر كفاءة
+                    وعدالة، انعكس ذلك إيجابًا على مستوى الإنتاجية، والاستقرار، والتنمية الشاملة في المجتمع.
+                </p>
+
+                <h3 class="Heading-3">2-1. مشكلة البحث وتساؤلاته</h3>
+                <p>يواجه النظام الصحي في اليمن تحديات كبيرة وواسعة في ظل استمرار الأزمات المتعددة التي يشهدها المجتمع
+                    اليمني، وتفاقم آثار الصراع المسلح والانقسام السياسي، والاقتصادي، والاجتماعي. ونتيجةً لذلك، حرمت
+                    شريحة كبيرة من السكان، ولا سيما في مناطق الاشتباكات والنزاعات المسلحة، من الحصول على الخدمات الصحية
+                    الأساسية والملحة، مما يشكل تهديدًا مباشرًا لحياة الآلاف من اليمنيين، لا سيما الأطفال، والنساء، وكبار
+                    السن، والأشخاص ذوي الإعاقة.
+                </p>
+                <p>ومما لا شك فيه أن النظام الصحي في اليمن كان يعاني أصلًا من إشكاليات هيكلية وإدارية قبل عام 2011م،
+                    بوصفه بداية مرحلة من الاضطرابات السياسية المتصاعدة، إلا أن هذه التحديات تفاقمت بشكل حاد خلال السنوات
+                    اللاحقة. لقد تعرض القطاع الصحي لتدهور كبير نتيجةً للأضرار المباشرة التي لحقت بالمستشفيات والمراكز
+                    الصحية جراء القصف والاستهداف المستمر للبنية التحتية، إضافةً إلى ضعف وصول الخدمات الصحية في العديد من
+                    المناطق، وتراجع قدرة النظام الصحي على الاستجابة للاحتياجات المتزايدة للسكان.
+                </p>
+                <p>علاوةً على ذلك، أسهمت هجرة وانسحاب أعداد كبيرة من الكوادر الطبية المؤهلة، سواءٌ المحلية منها أو
+                    الوافدة، في تفاقم أزمة النظام الصحي، مما أدى إلى نقص حاد في الكفاءات البشرية الصحية، وتراجع جودة
+                    الخدمات المقدمة؛ الأمر الذي انعكس سلبًا على كفاءة النظام الصحي ككل، وفاقم من حجم التحديات التي
+                    يواجهها النظام الصحي في تلبية الاحتياجات الصحية المتزايدة للسكان. وانطلاقًا من ذلك كله، يظهر لدينا
+                    عدد من التساؤلات التي يحاول هذا البحث الإجابة عنها، وهي:
+                </p>
+                <ol>
+                    <li>ما واقع النظام الصحي
+                        في اليمن وفقًا للمؤشرات الصحية الأساسية؟ </li>
+                    <li>ما هي أهم التحديات
+                        التي تواجه النظام الصحي في اليمن؟</li>
+                    <li>ما طبيعة الآثار
+                        الناجمة عن التحديات الصحية؟ وكيف انعكست على مستوى تقديم وكفاءة
+                        الخدمات الصحية؟ </li>
+                    <li>ما أبرز التجارب العالمية الرائدة في تطوير
+                        النظم الصحية وتحسين كفاءتها
+                        وجودتها؟ </li>
+                    <li>ما هي الدروس المستفادة
+                        من هذه التجارب العالمية، وما مدى إمكانية الاستفادة منها وتطبيقها على
+                        واقع المجتمع اليمني؟</li>
+                </ol>
+
+                <h3 class="Heading-3">3-1. أهمية البحث</h3>
+                <p>تبرز أهمية هذا البحث من أهمية الموضوع الذي يتناوله، إذ يُعد القطاع الصحي أحد أهم القطاعات الحيوية
+                    التي تعكس مستوى التقدم والتطور لأي مجتمع، كما يُمثل مؤشرًا أساسيًا لجودة الحياة ومستوى التنمية
+                    المستدامة فيه. ويكتسب هذا البحث أهميته كذلك من كونه يقدم قراءة تحليلية لواقع الوضع الصحي في اليمن،
+                    بالاعتماد على المؤشرات الصحية والإحصائيات والتقارير المحلية والدولية، مما يُسهم في تقديم صورة دقيقة
+                    وموضوعية عن الوضع الصحي القائم. إضافةً إلى ذلك، يُتوقع أن يساعد هذا البحث القائمين على القطاع الصحي
+                    وصناع القرار على التعرف على أبرز التحديات التي تواجه هذا القطاع، وفهم أبعادها وانعكاساتها، بما يتيح
+                    إمكانية صياغة حلول ومعالجات تُسهم إلى حد ما في تحسين كفاءة الخدمات الصحية ورفع مستوى أدائها. علاوةً
+                    على ذلك، يقدم هذا البحث خلاصة لأهم التجارب العالمية الرائدة في المجال الصحي، ويطرح تحليلًا حول
+                    إمكانية الاستفادة منها وتطبيقها على السياق اليمني، بما يُسهم في تطوير الخدمات الصحية في اليمن
+                    والارتقاء بمستواها.
+                </p>
+
+                <h3 class="Heading-3">4-1. أهداف البحث</h3>
+                <p>يتمثل الهدف العام لهذا البحث في تحليل الوضع الصحي في اليمن، وذلك من خلال قراءة المؤشرات وتحليل
+                    التحديات الراهنة التي تواجه النظام الصحي، في ضوء استعراض التجارب العالمية الرائدة والاستفادة منها.
+                    ومن هذا الهدف العام، تتفرع الأهداف الآتية:
+                <ol>
+                    <li>التعرف على واقع النظام الصحي في اليمن من خلال
+                        تحليل المؤشرات الصحية الأساسية. </li>
+                    <li>تحديد أبرز التحديات
+                        التي تواجه النظام الصحي في اليمن وأثرها على مستوى تقديم الخدمات
+                        الصحية. </li>
+                    <li>استعراض بعض التجارب
+                        العالمية الرائدة في تطوير النظم الصحية وتحسين كفاءتها ونوعيتها.
+                    </li>
+                    <li>استخلاص الدروس المستفادة من التجارب العالمية
+                        وتوضيح إمكانية الاستفادة منها
+                        وتطبيقها في اليمن.</li>
+                </ol>
+                </p>
+
+                <h3 class="Heading-3">5-1. منهج البحث</h3>
+                <h4 class="Heading-4">1-5-1. المنهج الوصفي التحليلي</h4>
+                <p>يعتمد هذا البحث على المنهج الوصفي التحليلي، وذلك من خلال وصف واقع النظام الصحي في اليمن، وتحليل
+                    المؤشرات الصحية الأساسية ذات الصلة، بما يوضح طبيعة الوضع القائم في النظام الصحي، بالإضافة إلى تحليل
+                    أبرز التحديات التي تواجه هذا القطاع، والوقوف على آثارها وانعكاساتها على مستوى وجودة الخدمات الصحية
+                    المقدمة. وفي ضوء ذلك، يتناول البحث أيضًا تحليل بعض التجارب الدولية الرائدة في المجال الصحي، بهدف
+                    استخلاص الدروس المستفادة منها، وتحديد مدى إمكانية تطبيقها على المجتمع اليمني، بما يسهم في تقديم رؤية
+                    تحليلية تساعد على تحسين أداء النظام الصحي.
+                </p>
+                <h4 class="Heading-4">2-5-1. المنهج المقارن</h4>
+                <p>استفاد البحث من المنهج المقارن في مقارنة واقع النظام الصحي في المجتمع اليمني بالتجارب العالمية، بهدف
+                    إبراز أوجه التشابه والاختلاف في مستوى الأداء والكفاءة الصحية. لقد اعتمد هذا المنهج على إجراء مقارنات
+                    مع دول كتايوان، وكوريا الجنوبية، وسويسرا، وهي دول رائدة في جودة أنظمتها الصحية، بما يتيح استخلاص
+                    الفجوات وأبرز عناصر النجاح لتلك التجارب، والاستفادة منها في تحليل الوضع الصحي القائم في اليمن.
+                </p>
+                <h4 class="Heading-4">3-5-1. الأسلوب الإحصائي</h4>
+                <p>استند البحث إلى الأسلوب الإحصائي في عرض وتحليل البيانات، والأرقام، والمؤشرات المتعلقة بالنظام الصحي
+                    في اليمن، وذلك بالاعتماد على ما ورد في الإحصائيات والتقارير المحلية والدولية ذات الصلة.
+                </p>
+
+                <h3 class="Heading-3">6-1. حدود البحث</h3>
+                <ol>
+                    <li><span class="CharOverride-1">الحدود الموضوعية: </span>تتمثل الحدود الموضوعية لهذا البحث في دراسة
+                        وتحليل الوضع الصحي في اليمن.</li>
+                    <li><span class="CharOverride-1">الحدود المكانية: </span>الجمهورية اليمنية.</li>
+                    <li><span class="CharOverride-1">الحدود البشرية: </span>سكان الجمهورية اليمنية.</li>
+                    <li><span class="CharOverride-1">الحدود الزمنية: </span>يقتصر هذا البحث على تحليل الوضع الصحي في
+                        الجمهورية اليمنية خلال الفترة (2011-2026م)، وهي مرحلة شهدت تحولات سياسية، واقتصادية، واجتماعية
+                        انعكست بشكل مباشر على النظام الصحي في اليمن.</li>
+                </ol>
+
+                <h3 class="Heading-3">7-1. مفاهيم ومصطلحات البحث</h3>
+                <h4 class="Heading-4">1-7-1. الوضع الصحي </h4>
+                <p><span class="CharOverride-1">تعرف الصحة بأنها: </span>مستوى الكفاءة الوظيفية للكائن الحي. أما عند
+                    الإنسان، فإن الصحة تكون لدى الأفراد والمجتمعات (عون والعبادي، 2025، 512).</p>
+                <p><span class="CharOverride-1">ووفقًا لتعريف منظمات الصحة العالمية، فإنها: </span>حالة من اكتمال
+                    السلامة البدنية، والعقلية، والاجتماعية، وليست مجرد غياب المرض أو العجز (Schramme, 2023, 210) .</p>
+                <p><span class="CharOverride-1">أما الوضع الصحي، فيمكن تعريفه إجرائيًا بأنه: </span> الحالة العامة التي
+                    بلغها النظام الصحي في اليمن خلال الفترة (2011-2026م)، بما يشمله من مستوى انتشار الأمراض، ومعدلات
+                    الوفيات، ومدى توفر وجودة الخدمات الصحية المقدمة للسكان، وما يعكسه من كفاءة وجودة الأداء الصحي في
+                    البلاد.
+                </p>
+
+                <h2>2. الإطار النظري والبحث</h2>
+                <h3 class="Heading-3">1-2. واقع النظام الصحي في اليمن</h3>
+                <p>في ظل الظروف الاستثنائية التي تمر بها اليمن خلال السنوات الأخيرة، يشهد النظام الصحي تراجعًا ملحوظًا
+                    في أدائه وقدرته على تلبية الاحتياجات الأساسية للسكان. ويُعد هذا التدهور انعكاسًا مباشرًا لتداخل
+                    مجموعة من العوامل السياسية، والاقتصادية، والإنسانية التي أثّرت بشكل كبير على البنية التحتية الصحية
+                    وكفاءة الخدمات المقدمة.
+                </p>
+                <p>لقد أظهرت مجموعة من المؤشرات الصحية الأساسية حجم هذا التدهور، حيث تراجعت مؤشرات الوفيات العامة، مثل:
+                    تراجع متوسط العمر المتوقع، وارتفاع معدل وفيات الأطفال دون سن الخامسة، إضافةً إلى استمرار ارتفاع معدل
+                    وفيات الأمهات. كما تشير مؤشرات انتشار الأمراض والأوبئة إلى تفاقم الوضع الصحي، من خلال تفشي سوء
+                    التغذية وانتشار العديد من الأمراض والأوبئة كجائحة فيروس كورونا. وفي المقابل، تعكس مؤشرات الخدمات
+                    الصحية ضعف التغطية الصحية، لا سيما فيما يتعلق بتغطية التطعيمات وخدمات الأمومة والطفولة. ويمكن الحديث
+                    عن واقع النظام الصحي في اليمن، وذلك على النحو الآتي:
+                </p>
+                <h4 class="Heading-4">1-1-2. المؤشرات الصحية في اليمن «قراءة تحليلية»</h4>
+                <p>يشير مفهوم النظام الصحي إلى بنية معقدة متعددة الأبعاد تضم المؤسسات، والموارد، والأنشطة المختلفة التي
+                    تتكامل من أجل تحسين صحة السكان، وتقديم الرعاية الصحية بصورة فعالة (Alaeddini et al, 2022, p1).
+                </p>
+                <p>وتمثل مؤشرات النظام الصحي أحد عناصر التنمية المستدامة، بل أحد أهم أهدافها الأساسية، فالاستثمار في
+                    الصحة يعني الاستثمار في الموارد البشرية التي تعمل على تحقيق التنمية لأي مجتمع من المجتمعات. وفي ظل
+                    الأزمات العديدة التي واجهتها بلادنا - ولا تزال - تراجعت مؤشرات النظام الصحي بشكل كبير، ما انعكس بشكل
+                    مباشر على مستوى كفاءة النظام الصحي، وجودة الخدمات الصحية المقدمة، وغيرها. ويمكن أن نشير هنا إلى أهم
+                    هذه المؤشرات وذلك على النحو الآتي:
+                </p>
+                <h5 class="Heading-5 rwanda">1-1-1-2. مؤشرات الوفيات الأساسية</h5>
+                <ul>
+                    <li><span class="CharOverride-1">مؤشرات متوسط العمر المتوقع:</span><br>
+                        تظهر مؤشرات متوسط العمر المتوقع في اليمن خلال الفترة (2011-2024م) إلى وجود ارتفاع تدريجي رغم
+                        بعض التذبذبات. ارتفع متوسط العمر المتوقع الإجمالي من 67.41 سنة عام 2011م إلى 69.44 سنة عام
+                        2024م، بزيادة بلغت نحو 2.03 سنة. كما يتضح أن متوسط العمر المتوقع لدى النساء كان أعلى من
+                        الرجال في جميع السنوات؛ إذ بلغ في عام 2024م نحو 71.55 سنة للنساء مقابل 67.37 سنة للرجال.
+                        ويُلاحظ انخفاض نسبي في بعض السنوات، ولا سيما خلال الفترة (2018-2021م)، قبل أن يعاود الارتفاع
+                        بشكل ملحوظ خلال الأعوام اللاحقة ليصل إلى أعلى مستوى له في عام 2024 (Country Economy, 2024).
+                        ويمكن أن نوضح متوسط العمر المتوقع بشكل أكبر وذلك من خلال الجدول الآتي:
+                        <p class="table-caption-p">جدول <span>(1)</span><br>يوضح متوسط العمر المتوقع في اليمن خلال
+                            الفترة (2014-2021م)
+                        </p>
+                        <div class="table-wrapper add-padding">
+                            <table class="Table-Style" id="table001">
+                                <colgroup>
+                                    <col class="_idGenTableRowColumn-1" />
+                                    <col class="_idGenTableRowColumn-2" />
+                                    <col class="_idGenTableRowColumn-3" />
+                                    <col class="_idGenTableRowColumn-3" />
+                                </colgroup>
+                                <thead>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Header" rowspan="2">
+                                            <p class="Table-Header">تاريخ</p>
+                                        </td>
+                                        <td class="Table-Style Header" rowspan="2">
+                                            <p class="Table-Header">متوسط العمر المتوقع</p>
+                                        </td>
+                                        <td class="Table-Style Header" colspan="2">
+                                            <p class="Table-Header">متوسط العمر المتوقع </p>
+                                        </td>
+                                    </tr>
+                                    <tr class="No-Table-Style _idGenTableRowColumn-6">
+                                        <td class="Table-Style Header">
+                                            <p class="Table-Header">الرجال</p>
+                                        </td>
+                                        <td class="Table-Style Header">
+                                            <p class="Table-Header">النساء</p>
+                                        </td>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2024م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.44</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.37</p>
+                                        </td>
+                                        <td class="No-Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">71.55</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2023م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.30</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.24</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">71.39</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2022م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.95</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">65.67</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">70.32</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2021م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">66.02</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">63.09</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.17</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2020م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">66.44</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">63.33</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.81</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2019م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">66.57</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">63.34</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">70.06</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2018م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">65.92</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">62.31</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.88</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2017م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.12</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">64.30</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">70.12</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2016م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.11</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">64.40</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.96</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2015م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">66.76</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">63.99</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.71</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2014م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">68.00</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">66.00</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">70.04</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2013م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.96</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">66.03</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.91</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2012م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.57</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">65.55</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.61</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">2011م</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">67.41</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">65.44</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">69.40</p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="source-2"><span class="CharOverride-1">المصدر: </span>Country Economy, 2024</div>
+                        <p>وعلى الرغم من التحسن الملحوظ الذي شهده متوسط العمر المتوقع خلال الفترة الأخيرة، إلا أن
+                            مستوياته لا تزال منخفضة مقارنةً بالعديد من المجتمعات الأخرى، وهو ما يعكس استمرار التحديات
+                            التي تواجه القطاع الصحي في اليمن. كما أن هذا التحسن يظل معرضًا للتراجع في ظل حالة عدم
+                            الاستقرار التي تعيشها البلاد، وما يترتب عليها من تدهور في الخدمات الصحية، وتراجع الأوضاع
+                            الاقتصادية، وضعف الأمن الغذائي، وانتشار الأمراض، إلى جانب محدودية الوصول إلى الرعاية الصحية
+                            الأساسية.
+                        </p>
+                    </li>
+                    <li><span class="CharOverride-1">معدل وفيات الأطفال دون سن الخامسة</span><br>
+                        يُعد معدل وفيات الأطفال دون سن الخامسة من المؤشرات الصحية المهمة التي تعكس مستوى حجم الرعاية
+                        والخدمات الصحية التي يتلقاها الأطفال في فترة الحمل وما بعدها، ما تعكس أيضًا مؤشرات التنبؤ
+                        المستقبلي لصحة الأجيال القادمة، ومن أهمها مستوى النمو السكاني والتركيب العمري للسكان.
+                        <p class="li-p">وفي اليمن، تُعد مثل هذه المؤشرات من المؤشرات المرتفعة عالميًا حيث يموت نحو 62,000 طفل سنويًا
+                            في اليمن قبل بلوغ سن الخامسة، وقد ظل معدل وفيات الأطفال دون سن الخامسة في البلد آخذًا في
+                            الارتفاع على مدار السنوات القليلة الماضية، حيث وصل إلى 62 حالة وفاة لكل 1,000 مولود حي في
+                            عام 2021م. وقد سُجل تحسن محدود في الفترة بين عام 2021 و2023م، إذ بلغ معدل وفيات الأطفال دون
+                            سن الخامسة 41 وفاة لكل 1,000 مولود حي، حيث إن معدل الوفيات بين الفتيان (45) وفاة (لكل 1,000
+                            مولود حي) وهو أعلى من معدل الفتيات (35) وفاة (لكل 1,000 مولود حي). ووفقًا لنتائج المسح
+                            العنقودي المتعدد المؤشرات، فإنه لم يحدث أي تغيير في اتجاه جميع معدلات وفيات الأطفال على مدار
+                            السنوات الخمس عشرة الماضية، في حين انخفض معدل وفيات الأطفال حديثي الولادة انخفاضًا هامشيًا
+                            من 22 إلى 21 وفاة لكل 1,000؛ وانخفض معدل وفيات الرضع من 39 إلى 35 وفاة لكل 1,000؛ وانخفض
+                            معدل وفيات الأطفال دون سن الخامسة من 44 إلى 41 لكل 1,000 (منظمة الصحة العالمية، 2024، 3).
+                        </p>
+                    </li>
+                    <li><span class="CharOverride-1">معدل وفيات الأمهات</span><br>
+                        تشير الإحصائيات إلى أنه تموت امرأة كل ساعتين بسبب مضاعفات الحمل والولادة في اليمن لا سيما في
+                        المناطق الريفية التي تفتقر إلى الخدمات الأساسية للصحة الإنجابية، ومعظم هذه الوفيات من
+                        القاصرات اللاتي بلغت نسبة إنجابهن 47% نتيجةً لحالات الزواج المبكر (منظمة رايتس رادار لحقوق
+                        الإنسان، 2020، 13).
+                        <p class="li-p">وتشير الإحصائيات إلى أن نسبة وفيات الأمهات لكل 100 ألف مولود حي في اليمن بلغت 183 امرأة عام
+                            2020م، وقد شهدت اليمن في عام 2020م حالة تنبيه مرتفعة للغاية «أو» حالة تنبيه مرتفعة من عبء
+                            وفيات الأمهات. ويلاحظ أن اليمن من بين الدول التي تعاني من ارتفاع نسبة وفيات الأمهات على
+                            مستوى العالم، حيث تموت امرأة يمنية كل ساعتين أثناء الولادة لأسباب يمكن الوقاية منها، في حين
+                            تحتاج ما يقدر بنحو 8.1 مليون امرأة وفتاة في سن الإنجاب إلى المساعدة للحصول على خدمات الصحة
+                            الإنجابية، بما في ذلك رعاية ما قبل الولادة، وخدمات الولادة الآمنة، ورعاية ما بعد الولادة،
+                            وتنظيم الأسرة، والرعاية التوليدية الطارئة، ورعاية الأطفال حديثي الولادة (وزارة التخطيط
+                            والتعاون الدولي، 2023، 12). وكل هذه الخدمات هي خدمات مهمة وملحة تتلقاها العديد من النساء في
+                            كثير من المجتمعات بشكل عاجل، ومنتظم، ومستمر، لكنها في مجتمعنا اليمني تُعد من الخدمات التي
+                            يقل توفرها لا سيما في المناطق الريفية البعيدة عن الوصول لهذه الخدمات، أو كونها مناطق خطرة،
+                            أو مناطق نزاع مسلح. ويمكن هنا أن نوضح تقديرات نسبة وفيات الأمهات خلال الفترة من 2000- 2022م
+                            وذلك كما في الجدول الآتي:
+                        </p>
+                        <p class="table-caption-p">جدول <span>(2)</span><br>يوضح اتجاهات تقديرات نسبة وفيات الأمهات في
+                            اليمن للفترة من 2000-2020م</p>
+                        <div class="table-wrapper add-padding">
+                            <table class="Table-Style" id="table002">
+                                <colgroup>
+                                    <col class="_idGenTableRowColumn-7" />
+                                    <col class="_idGenTableRowColumn-8" />
+                                </colgroup>
+                                <thead>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Header">
+                                            <p class="Table-Header">المؤشر</p>
+                                        </td>
+                                        <td class="Table-Style Header">
+                                            <p class="Table-Header">القيمة</p>
+                                        </td>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">النقطة التقديرية (MMR)</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">183 وفاة لكل 100,000 ولادة حية</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">عدد وفيات الأمهات</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">1,900 حالة وفاة</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">خطر الوفاة مدى الحياة </p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">130 امرأة</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="Table-Style">
+                                        <td class="Table-Style Cell-Style-1 gray-background">
+                                            <p class="Table-Cells">نسبة الوفيات
+                                                الأمومية (PM) – النقطة التقديرية</p>
+                                        </td>
+                                        <td class="Table-Style Cell-Style-1 white-background">
+                                            <p class="Table-Cells">%12.5</p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="source-2"><span class="CharOverride-1">المصدر: </span>الباحثة بالاستناد إلى مرجع
+                            (World Health Organization et al., 2023, 86)</div>
+                        <p>ومن خلال الجدول رقم (2)، نجد أن البيانات تشير إلى أن معدل وفيات الأمهات في اليمن يقدر بنحو
+                            183 وفاة لكل 100,000 ولادة حية، مع نطاق عدم يقين - أي أن هذه القيمة غالبًا ما تكون تقديرًا
+                            وليست القيمة الحقيقية الدقيقة - يتراوح بين 120 و271 وفاة. ويُسجل سنوياً حوالي 1,900 وفاة
+                            أمومية، كما أن خطر الوفاة مدى الحياة يصل إلى امرأة واحدة من كل 130 امرأة. وتبلغ نسبة الوفيات
+                            الأمومية من إجمالي وفيات النساء في سن الإنجاب حوالي 12.5%، ما يعكس ارتفاع العبء الصحي
+                            المرتبط بالحمل والولادة في البلاد، بالإضافة إلى كونه من أكثر المخاطر التي تحيق بالأمهات في
+                            اليمن.</p>
+                    </li>
+                </ul>
+
+                <h5 class="Heading-5">2-1-1-2. مؤشرات انتشار الأمراض والأوبئة</h5>
+                <p>في اليمن، أدت الظروف الاستثنائية خلال السنوات الأخيرة إلى تدهور واضح في المؤشرات الصحية، وعودة انتشار
+                    عدد من الأمراض والأوبئة التي كانت تحت السيطرة في السابق، مثل: الكوليرا، والحصبة، وحمى الضنك، إضافةً
+                    إلى استمرار تأثير جائحة فيروس كورونا. ويمكن أن نشير إلى هذه الحالة من التدهور الصحي وذلك على النحو
+                    الآتي:
+                <ul>
+                    <li><span class="CharOverride-1">سوء التغذية</span><br>
+                        ارتفع عدد الأطفال دون سن الخامسة الذين يعانون من سوء التغذية الحاد أو الهزال بنسبة 34% مقارنة
+                        بالعام 2023م، مما أثر على أكثر من 600,000 طفل، من بينهم 120,000 طفل يعانون من سوء التغذية الحاد.
+                        ويعزى هذا الارتفاع الحاد إلى التأثير المركب لتفشي الأمراض مثل الكوليرا والحصبة، وارتفاع معدلات
+                        انعدام الأمن الغذائي، ومحدودية الوصول إلى المياه الصالحة للشرب، والتدهور الاقتصادي،
+                        وغيرها. وينطبق المستوى الأشد خطورة في إطار التصنيف المرحلي المتكامل لسوء التغذية الحاد (IPC
+                        AMN)، وهو سوء التغذية الحاد الحرج للغاية (المرحلة الخامسة من التصنيف المرحلي المتكامل لسوء
+                        التغذية الحاد)، على المناطق التي يتجاوز فيها معدل انتشار سوء التغذية الحاد بنسبة 30%. وللمرة
+                        الأولى، تم الإبلاغ عن هذا المستوى في محافظة الحديدة في مديريتي الخوخة وحيس، ومحافظة تعز مديرية
+                        المخا في الفترة من نوفمبر 2023م إلى يونيو 2024م. وفي الحديدة، ارتفع معدل انتشار سوء التغذية
+                        الحاد إلى 33.9% من 25.9% (منظمة اليونيسف، 2024).
+                        <p class="li-p-both">وقد أشارت منظمة أطباء بلا حدود إلى هذا الارتفاع في تقريرها، حيث عالجت المرافق المدعومة لها
+                            خلال الفترة من يناير 2022م إلى ديسمبر 2024م عدد 35,442 طفلًا يعانون من سوء التغذية ممن هم
+                            دون الخامسة (من 0 إلى 59 شهرًا)، مع زيادة في أعداد الحالات خلال فترات الذروة الموسمية،
+                            وأعباء علاجية غير مسبوقة في أشهر الذروة.
+                        </p>
+                        <p class="li-p-both">وفي عام 2023م، أدخل قرابة 14 ألف حالة، تلتها أكثر من 13,500 حالة في عام 2024م إلى مرافق منظمة
+                            أطباء بلا حدود استجابةً للاحتياجات المقلقة في السنوات الأخيرة. لقد سعت المنظمة من خلال
+                            برامجها الغذائية في عامي 2022 و2023م إلى افتتاح مركز للتغذية العلاجية للمرضى المقيمين بسعة
+                            73 سريرًا في الضحي بمحافظة الحديدة، وقد افتتح هذا المركز في أكتوبر 2022م، ليصبح في وقت قياسي
+                            من أكبر وأهم مراكز التغذية العلاجية في اليمن من حيث عدد المرضى، حيث عالج أكثر من 10 آلاف طفل
+                            خلال عامي 2023 و2024م. يواجه هذا المركز إلى جانب خمسة مراكز علاجية أخرى مدعومة من أطباء بلا
+                            حدود عبئًا متزايدًا من الحالات بشكل منتظم (أطباء بلا حدود، 2025، 4).
+                        </p>
+                        <p class="li-p">تكشف هذه البيانات أن الزيادة في معدلات سوء التغذية الحاد ليست ظاهرة عابرة، وإنما تمثل
+                            انعكاسًا مباشرًا لتراكم الأزمات الإنسانية، والاقتصادية، والصحية التي يشهدها اليمن. كما أن
+                            انتقال بعض المديريات إلى أعلى مستويات الخطورة في التصنيف المرحلي المتكامل لسوء التغذية الحاد
+                            يعد مؤشرًا على فشل العوامل الوقائية في حماية الأطفال من تداعيات الأزمة؛ الأمر الذي ينذر
+                            بارتفاع معدلات الوفيات بين الأطفال، وما يترتب على ذلك من آثار بعيدة المدى على رأس المال
+                            البشري والتنمية المستقبلية في البلاد.
+                        </p>
+                    </li>
+                    <li><span class="CharOverride-1">انتشار الأمراض والأوبئة</span><br>
+                        أدت الأزمة التي تعيشها اليمن خلال السنوات الأخيرة إلى عودة العديد من الأمراض والأوبئة التي كانت
+                        قد انحسرت أو تم القضاء عليها في مراحل سابقة، حيث عادت للانتشار بصورة واسعة نتيجة جملة من
+                        العوامل، من أبرزها: تدهور الخدمات الصحية، وضعف شبكات الصرف الصحي، ونقص المياه الصالحة للشرب،
+                        وتردي الأوضاع المعيشية للسكان. ومن أهم الأمراض التي شهدت انتشارًا ملحوظًا خلال هذه الفترة:
+                        الكوليرا، والملاريا، وحمى الضنك، والدفتيريا، وغيرها؛ الأمر الذي زاد من الأعباء الصحية والإنسانية
+                        التي تواجهها البلاد.
+                        <p class="li-p-both">ففي العام 2019م، كانت هناك 860 ألف حالة مشتبه بإصابتها بالكوليرا (الإسهال المائي الحاد)،
+                            وسجلت بالفعل 56 ألف إصابة في الأسابيع الأولى من العام 2020م. تؤثر الكوليرا على 93% من
+                            مديريات اليمن البالغ عددها 333 مديرية، وقد توفي أكثر من 4,000 شخص، بينما تأثر بالإصابة أكثر
+                            من مليون شخص منذ العام 2017م (ليبوس، 2021، 4). خلال الفترة الممتدة من الأسبوع الأول إلى
+                            الأسبوع الخامس والعشرين من عام 2025م، تم الإبلاغ عن 38,120 حالة مشتبه بإصابتها بالكوليرا في
+                            المناطق الشمالية فقط، من بينها 105 حالات وفاة مرتبطة بالمرض (Health Cluster Yemen, 2025,p2).
+                        </p>
+                        <p class="li-p-both">أما ما يتعلق بمرض الملاريا، ففي بداية عام 2024م، أبلغت اليمن عن 1,051,287 حالة اشتباه
+                            بإصابتها بالملاريا و 13,739 حالة اشتباه بإصابتها بحمى الضنك (الرباط وآخرون، 2025، 7).
+                        </p>
+                        <p class="li-p">من ناحية أخرى، أعلن مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (UNOCHA) أن اليمن سجل 47,817
+                            حالة إصابة بالحصبة وحمى الضنك، من بينها 281 حالة وفاة مرتبطة بهما خلال العام 2025م، مما يؤكد
+                            تفاقم الأزمة الصحية العامة في البلاد. ووفقًا لأحدث تقرير صادر عن المكتب، شكلت حالات الاشتباه
+                            بحمى الضنك الجزء الأكبر من هذه الأرقام، حيث تم تسجيل أكثر من 24,000 إصابة جديدة و67 حالة
+                            وفاة في 15 محافظة. وأشار التقرير إلى أن الإصابات بحمى الضنك ارتفعت بنسبة 36% مقارنة بعام
+                            2024م، محذرًا من أن اكتشاف النمطين الفيروسيين 3 و4 في محافظتي عدن ولحج قد زاد من المخاوف
+                            نتيجةً لارتفاع خطر الأعراض الشديدة والوفيات. علاوةً على ذلك، فقد أظهر التقرير ارتفاعًا حادًا
+                            في حالات الإصابة بالحصبة، حيث تم تسجيل 23,817 حالة مؤكدة و214 حالة وفاة خلال العام الماضي
+                            (Yemen Online, 2026).
+                        </p>
+                    </li>
+                    <li><span class="CharOverride-1">تفشي فيروس كورونا</span><br>
+                        مثّل فيروس كورونا مشكلةً حقيقة لدول متقدمة صحيًا، حيث ارتفعت فيها حالات الإصابات والوفيات على
+                        الرغم من إمكانياتها الهائلة. كثرت الدعوات إلى التركيز على عنصر الوقاية والحماية من قِبل الأفراد
+                        تجنبًا للانتشار، ولعدم الوصول إلى نتائج كارثية وخسائر في الأرواح؛ فكيف إن وصل الفيروس إلى بلد
+                        يعاني من ويلات الحروب وتبعاتها لسنوات. ارتفعت مؤشرات الوفيات والإصابات في اليمن بشكل كبير بين
+                        الناس، وبدأت الخسائر تظهر بشكل كبير في الأطقم الطبية التي حاولت تفادي الأزمة والتخفيف منها. وإذا
+                        تحدثنا بلغة الأرقام، نجد أنه حتى نهاية يونيو 2021م تم تسجيل 6,920 حالة إصابة بفيروس كورونا
+                        المستجد في اليمن، شملت على 1,361 حالة وفاة و4,068 حالة تعافٍ (العبسي، 2024، 10).
+                        <p class="li-p">
+                            والجدير بالذكر أنه وعلى الرغم من الانحسار الكبير في انتشار هذا الفيروس على مستوى العالم وفي
+                            اليمن، إلا أنه في تلك الفترة مثل تهديدًا حقيقيًا لعديد من الأسر التي تجد نفسها غير قادرة على
+                            مواجهة الأمراض الشائعة، ناهيك عن هذا الفيروس الوبائي الذي حصد أرواح الكثيرين حول العالم، حتى
+                            في دول تمتلك إمكانات اقتصادية وصحية عالية، وهي إمكانات لا تكاد تُقارن بما هو متاح في اليمن.
+                        </p>
+                    </li>
+                </ul>
+                </p>
+
+                <h5 class="Heading-5">3-1-1-2. مؤشرات الخدمات الأساسية</h5>
+                <p>تُعد خدمات التطعيم ورعاية الأمومة والطفولة من أهم الخدمات الصحية الأساسية، لما لها من دور في الوقاية
+                    من الأمراض، وخفض معدلات الوفيات، وتعزيز صحة الأمهات والأطفال، كما يُعد مستوى تغطية هذه الخدمات
+                    مؤشرًا رئيسًا على كفاءة النظام الصحي وإمكانية وصول السكان إلى الرعاية الصحية، خاصةً في ظل الأزمات
+                    التي تؤثر في استمرارية تقديم الخدمات وجودتها. ويمكن الحديث عن أهم هذه المؤشرات في اليمن على النحو
+                    الآتي:
+                <ul>
+                    <li><span class="CharOverride-1">خدمات الأمومة والطفولة</span><br>
+                        تواجه خدمات الأمومة والطفولة العديد من الإشكاليات، حالها حال الخدمات الصحية في اليمن. ففي عام
+                        2021م، أشارت الإحصائيات إلى وجود 5 ملايين امرأة وفتاة في سن الإنجاب، و1,7 مليون امرأة حامل ومرضع
+                        لديهن وصول محدود أو معدوم إلى خدمات الصحة الإنجابية (وزارة التخطيط والتعاون الدولي، 2022، 1).
+                        <p class="li-p-both">ووفقًا لصندوق الأمم المتحدة للسكان، تُعد اليمن من بين الدول التي تسجل أعلى معدلات وفيات
+                            الأمهات على مستوى العالم، كما تشير التقديرات إلى أن نحو 5 ملايين طفل بحاجة ماسة إلى خدمات
+                            صحية، وهي خدمات غير متاحة بشكل كافٍ في البلاد. إن من بين كل 5 مرافق صحية عاملة، لا يقدم سوى
+                            مرفق واحد فقط خدمات صحة الأم والطفل، مما يزيد من تفاقم الأزمة الصحية، ويهدد حياة الأمهات
+                            والأطفال (الرباط وآخرون، 2025، 4).
+                        </p>
+                        <p class="li-p">يُعد مؤشر وفيات الأمهات والأطفال من أهم المؤشرات الصحية التي تعكس مستوى تقديم خدمات الأمومة
+                            والطفولة في اليمن وجودتها، ومدى كفاءة النظام الصحي في توفير الرعاية الصحية الأساسية للنساء
+                            والأطفال. يشير ارتفاع هذا المؤشر إلى وجود تحديات في الوصول إلى خدمات الرعاية الصحية
+                            واستمراريتها وجودتها، مما يستدعي تعزيز التدخلات الصحية وتوسيع نطاق خدمات الأمومة والطفولة
+                            للحد من الوفيات التي يمكن الوقاية منها وتحسين النتائج الصحية.
+                        </p>
+                    </li>
+                    <li><span class="CharOverride-1">تغطية التطعيمات</span><br>
+                        تمثل التطعيمات الأساسية، الخاصة بالأمراض الوبائية والفيروسية لا سيما للأم والطفل، إحدى أهم
+                        العوامل التي تؤدي إلى الوقاية من العديد من الأمراض الفتاكة والسارية. ومما لا شك فيه أن الأوضاع
+                        التي مرت وتمر بها البلاد قد أثرت على حملات التطعيم سواءٌ بعدم انتظام أخذها أو عدم القدرة على
+                        إيصالها، لا سيما في مناطق النزاعات المسلحة أو مناطق الاشتباكات؛ الأمر الذي أثر على مستوى تغطية
+                        هذه التطعيمات لمن يحتاجها، مما أدى إلى فقدان عدد من الأرواح نتيجة ذلك. ففي عام 2022م، فقدت اليمن
+                        41,000 طفل نتيجة إصابتهم بأمراض كان يمكن علاجها أو تجنب الإصابة بها، حيث تفجع أسرة كل 13 دقيقة
+                        بفقدان طفلها.
+                        <p class="li-p-both">وفي الوقت الذي تمكنت فيه العديد من دول العالم من كبح انتشار الأمراض، مثل: الحصبة والسعال
+                            الديكي (الشاهوق) بفضل ارتفاع معدلات التطعيم، لا تزال اليمن متأخرة بشكل مقلق في هذا الجانب
+                            بسبب تدني معدلات تطعيم الأطفال الصغار، حيث لا يتلقى جرعات التطعيم الكاملة سوى أقل من 30% من
+                            الأطفال الذين تتراوح أعمارهم بين 2 و3 سنوات؛ الأمر الذي ينذر بانتشار الأوبئة. أيضًا، لا
+                            تتجاوز معدلات التطعيم ضد الحصبة، وشلل الأطفال، واللقاح الثلاثي للدفتيريا، والكزاز، والسعال
+                            الديكي 41%، و 46%، و 55% على التوالي، وهي أرقام بعيدة كل البعد عن المستوى المطلوب لضمان
+                            تحقيق المناعة الجماعية وحماية صحة الأطفال. إن صعوبة الوصول إلى الرعاية الصحية، والتردد بشأن
+                            اللقاحات، والنزاعات المسلحة، كلها عوامل تضافرت لتتسبب بعودة أمراض جرى السيطرة عليها من قبل.
+                        </p>
+                        <p class="li-p-both">يُعد ضعف القدرة على تغطية التطعيم أمرًا مقلقًا، حيث أنه في عام 2023م أصيب 137 طفلاً دون سن
+                            الخامسة بمرض الحصبة، وهو مرض شديد العدوى. وفي أغلب الأحيان، كان هؤلاء الأطفال من الذين لم
+                            يحصلوا على أي جرعة تطعيم نهائيًا - بما في ذلك التطعيمات الروتينية. كما أن شلل الأطفال جعل
+                            227 طفلًا يفقدون قدرتهم على اللعب والاستكشاف بحرية بسبب الشلل الذي لا يمكن علاجه (منظمة
+                            اليونيسيف، 2024، 4).
+                        </p>
+                        <p class="li-p">نخلص مما سبق إلى أن المؤشرات الصحية الواردة في التقارير المحلية والدولية تكشف بوضوح أن القطاع
+                            الصحي في اليمن يواجه أزمة عميقة وممتدة، برزت في تراجع معظم المؤشرات الصحية الأساسية، وارتفاع
+                            معدلات الوفيات والأمراض، وضعف تغطية الخدمات الصحية، وانخفاض مستوى الوصول إليها، لا سيما لدى
+                            الفئات الأكثر احتياجًا. ولا يُعد هذا التدهور وليد الظروف الراهنة فحسب، بل هو نتيجة تراكم
+                            تحديات سياسية، واقتصادية، وإنسانية، وتنظيمية أضعفت قدرة النظام الصحي على أداء وظائفه بكفاءة
+                            واستدامة. وانطلاقًا من ذلك، يصبح من الضروري الوقوف على أبرز التحديات التي تواجه النظام الصحي
+                            في اليمن، والتي سيتم تناولها في المحور التالي.
+                        </p>
+                    </li>
+                </ul>
+                </p>
+
+                <h3 class="Heading-3">2-2. التحديات التي تواجه النظام الصحي في اليمن</h3>
+                <p>أدت كل المشكلات السابقة والتدهور في المستوى الصحي في اليمن إلى تراجع خدمات النظام الصحي بشكل كبير لا
+                    سيما في الفترات الأولى للحرب وقبل دخولها إلى مرحلة التهدئة ولو جزئيًا. كل ذلك أفرز تحديات عدة
+                    يواجهها النظام الصحي، والمتمثلة في الآتي:
+                </p>
+                <h4 class="Heading-4">1-2-2. تدمير البنية التحتية للقطاع الصحي</h4>
+                <p>أثرت الحرب بشكل كبير وواضح على مستوى جودة الخدمات الصحية في اليمن، حيث وثق تحقيق قامت به منظمة مواطنة
+                    لحقوق الإنسان ومنظمة أطباء من أجل حقوق الإنسان للعام 2020م أن 120 مرفقًا صحيًا والعاملين الصحيين فيه
+                    قد تعرضوا لهجمات عنيفة من قِبل الأطراف المتحاربة منذ مارس 2015م وحتى ديسمبر 2018م. أدت هذه الهجمات
+                    إلى تدمير النظام الصحي في اليمن، ومقتل ما لا يقل عن 96 مدنيًا وعاملاً صحيًا من بينهم 10 أطفال، وجرح
+                    230 آخرين من بينهم 28 طفلًا في هذه المرافق. وحسب الإحصاءات للعام 2020م، فإن 51% فقط من المرافق
+                    الصحية في اليمن كانت تعمل بشكل تام، وحتى هذه المرافق واجهت نقصًا حادًا في الكوادر الصحية المؤهلة،
+                    وفي الأدوية، والمستلزمات والمعدات الطبية، بالإضافة إلى هروب العاملين الصحيين (حزام وشايف، 2023، 21).
+                </p>
+                <p>ومع دخول الهدنة في اليمن حيز التنفيذ في أبريل 2022م، تحسن مستوى الخدمات المقدمة في المرافق الصحية
+                    نوعًا ما، حيث تظهر البيانات المجمعة حتى يوليو 2023م أن 44% من المرافق الصحية في اليمن كانت تعمل
+                    جزئيًا فقط أو متوقفة كليًا عن العمل. يُعد نقص العاملين، والمعدات، والتمويل، والإمدادات الطبية من بين
+                    أكثر الأسباب التي عطلت تقديم الخدمات الصحية، في حين جرى تصنيف المئات من المرافق الصحية بأنها إما
+                    متضررة بالكامل أو متضررة جزئيًا خلال تلك الفترة، مما يعني أن الكثير منها لم يتم إصلاحها إلا بعد
+                    سنوات من تعرضها للضرر أو التدمير أول مرة (تحالف حماية الصحة في النزاع، 2023، 5).
+                </p>
+                <p>ومن المعلوم أن العديد من المرافق الصحية في اليمن أُنشئت بتمويل من الحكومة أو من الجهات المانحة، إلى
+                    جانب مساهمات المجتمعات المحلية والأهالي. ولذلك، فإن تعطل هذه المرافق أو خروجها عن الخدمة لا يقتصر
+                    أثره على توقف الخدمات الصحية المقدمة للسكان، بل يمتد إلى صعوبة إعادة تأهيلها أو إعادة بنائها في ظل
+                    التحديات السياسية، والاقتصادية، والمالية التي تعيشها البلاد، وما يرافق ذلك من محدودية الموارد وضعف
+                    القدرة على الاستثمار في البنية التحتية الصحية؛ الأمر الذي يزيد من الأعباء الملقاة على المرافق الصحية
+                    العاملة، ويؤخر جهود التعافي وإعادة بناء القطاع الصحي، مما ينعكس سلبًا على المؤشرات الصحية ومستوى
+                    الصحة العامة في اليمن.
+                </p>
+
+                <h4 class="Heading-4">2-2-2. اتساع حجم الاحتياجات الصحية مقارنة بالخدمات المقدمة</h4>
+                <p>منذ بداية الحرب، تدهور الوضع الصحي في اليمن بشكل كبير. ففي عام 2016م وبحسب مكتب تنسيق الشؤون
+                    الإنسانية في اليمن، فقد حوالي 14.7 مليون شخص القدرة على الوصول إلى خدمات الرعاية الصحية اللازمة
+                    نتيجة خروج العديد من المرافق الصحية عن الخدمة إما جزئيًا أو كليًا (عثمان، العشاري، 2017، 4). أضف إلى
+                    ذلك أن العديد من الأسر الفقيرة والمحتاجة لا تستطيع الحصول على الخدمات الصحية نظرًا لعدم قدرتها
+                    الاقتصادية على ذلك؛ الأمر الذي أكده تقرير منظمة اليونيسيف المتعلق بتحليل الفقر متعدد الأبعاد لدى
+                    الأسر وأبعاد الحرمان المتداخلة لدى الأطفال في اليمن 2024م المرتبط بالصحة بأن حوالي 25% من الأسر
+                    تفتقر إلى الرعاية الكافية في مرحلة ما قبل الولادة أو تطعيم الرضع، وأن 15.4% لديها حالات ولادة دون
+                    إشراف متخصصين مهرة، وأن 16.6% تعاني من حالة واحدة على الأقل من حالات الولادة المبكرة نتيجة لوضعها
+                    الاقتصادي، وعدم قدرتها المادية على الحصول على الخدمات (منظمة اليونيسيف، 2025، 17).
+                </p>
+                <p>ومن ضمن الاحتياجات الصحية العاجلة والملحة، تلك التي تتعلق بسوء التغذية لا سيما لدى الأطفال. والجدير
+                    ذكره هنا أن منظمة أطباء بلا حدود قد أطلقت تحذيراتها بأنها لم تعد قادرة على تلبية حجم الاحتياج
+                    لمواجهة هذه الأزمة الصحية التي تفتك بالعديد من الأطفال، مشيرة إلى أن حجم طاقاتها العلاجية أقل بكثير
+                    من مستوى الاحتياج للحالات المرضية التي تستقبلها، مقدمة تقريرًا تفصيليًا بذلك، ويمكن أن نوضح ذلك من
+                    خلال الجدول الآتي:
+                </p>
+                <p class="table-caption-p">جدول <span>(3)</span><br>يوضح معدلات إشغال الأسرة والاحتياجات التوسعية في بعض
+                    مراكز ومستشفيات التغذية العلاجية في اليمن خلال عام 2024م
+                </p>
+                <div class="table-wrapper add-padding">
+                    <table class="Table-Style" id="table003">
+                        <colgroup>
+                            <col class="_idGenTableRowColumn-9" />
+                            <col class="_idGenTableRowColumn-10" />
+                            <col class="_idGenTableRowColumn-11" />
+                            <col class="_idGenTableRowColumn-12" />
+                            <col class="_idGenTableRowColumn-13" />
+                        </colgroup>
+                        <thead>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">م
+                                    </p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">المرفق الصحي</p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">السعة السريرية</p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">معدل إشغال الأسرة 2024م</p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">الاحتياج
+                                        للتوسع
+                                        الموسمي</p>
+                                </td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">1</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مستشفى عبس (حجة)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">55 سريرًا</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%200</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">التوسع إلى 120 سريرًا</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">2</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مركز الضحي للتغذية العلاجية للمرضى
+                                        الداخليين (الحديدة)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">73 سريرًا</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%141</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">التوسع إلى 100 سرير</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">3</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مركز السلام للتغذية العلاجية للمرضى
+                                        الداخليين (عمران)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">23 سريرًا</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%254</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">التوسع إلى 51 سريرًا</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">4</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مركز حيدان للتغذية العلاجية للمرضى
+                                        الداخليين (صعدة)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">11 سريرًا</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%136</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">التوسع إلى 22 سريرًا</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">5</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مستشفى الأم والطفل في تعز– الحوبان (تعز)
+                                    </p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">22 سريرًا</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%88</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">لا يوجد توسع مذكور</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="source-2"><span class="CharOverride-1">المصدر: </span> الجدول من إعداد الباحثة
+                    بالاستناد إلى (منظمة أطباء بلا حدود، 2025، 5)
+                </div>
+                <p>تُظهر بيانات الجدول رقم (3) ارتفاعًا كبيرًا في معدلات إشغال الأسرة بمراكز التغذية العلاجية للمرضى
+                    الداخليين خلال عام 2024م، حيث تجاوزت معظم المرافق الطاقة الاستيعابية المصممة لها. وسجل مركز السلام
+                    بمحافظة عمران أعلى معدل إشغال بلغ 254%، يليه مستشفى عبس بمحافظة حجة بنسبة 200%، ثم مركز الضحي
+                    بمحافظة الحديدة بنسبة 141%، ومركز حيدان بمحافظة صعدة بنسبة 136%، بينما بلغ معدل الإشغال في مستشفى
+                    الأم والطفل بالحوبان في محافظة تعز 88%. تعكس هذه المعدلات المرتفعة حجم الطلب المتزايد على خدمات
+                    علاج سوء التغذية الحاد، لا سيما خلال مواسم الذروة؛ الأمر الذي استدعى التوسع الموسمي في الطاقة
+                    السريرية لبعض المرافق الصحية إلى أكثر من ضعف سعتها الأصلية.
+                </p>
+                <p>ومن خلال الجدول رقم (3)، يتضح وجود فجوة واضحة بين حجم الخدمات الصحية والتغذوية المقدمة، وحجم
+                    الاحتياجات الفعلية لمواجهة سوء التغذية لدى الأطفال، لا سيما في ظل تزامنه مع انتشار أمراض أخرى مرتبطة
+                    بالأوضاع الصحية والبيئية المتردية، مثل: حمى الضنك، والكوليرا، وغيرها من الأمراض المعدية. كما تعكس
+                    معدلات الإشغال المرتفعة الضغوط الكبيرة الواقعة على المرافق الصحية وقدرتها الاستيعابية المحدودة
+                    مقارنةً بأعداد الحالات الوافدة. وهذا ما أوضحته منظمة أطباء بلا حدود في تقريرها حول الفارق في مستويات
+                    استغلال الطاقة الاستيعابية للمرافق الصحية خلال عامي 2023 و2024م، والذي يمكن نلخصه من خلال الجدول
+                    التالي:
+                </p>
+                <p class="table-caption-p">جدول <span>(4)</span><br>يوضح معدلات إشغال الأسرة في مراكز ومستشفيات التغذية
+                    العلاجية المختارة في اليمن خلال عامي 2023-2024م
+                </p>
+                <div class="table-wrapper add-padding">
+                    <table class="Table-Style" id="table004">
+                        <colgroup>
+                            <col class="_idGenTableRowColumn-9" />
+                            <col class="_idGenTableRowColumn-15" />
+                            <col class="_idGenTableRowColumn-16" />
+                            <col class="_idGenTableRowColumn-13" />
+                        </colgroup>
+                        <thead>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Header" rowspan="2">
+                                    <p class="Table-Header">م
+                                    </p>
+                                </td>
+                                <td class="Table-Style Header" rowspan="2">
+                                    <p class="Table-Header">المرفق الصحي</p>
+                                </td>
+                                <td class="Table-Style Header" colspan="2">
+                                    <p class="Table-Header">معدل إشغال الأسرة</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">2023م</p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">2024م</p>
+                                </td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">1</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مركز التغذية
+                                        العلاجية
+                                        للمرضى
+                                        الداخليين
+                                        في
+                                        عبس
+                                        (جحة)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%64</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%96</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">2</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مركز التغذية
+                                        العلاجية
+                                        للمرضى
+                                        الداخليين
+                                        في
+                                        الضحي
+                                        (الحديدة)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%84</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%75</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">3</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مستشفى القناوص
+                                        (الحديدة)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%73</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%95</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">4</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مستشفى السلام
+                                        (عمران)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%191</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%254</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">5</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مستشفى حيدان (صعدة)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%108.4</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%78.1</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">6</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">مستشفى الأم والطفل في تعز – الحوبان
+                                        (تعز)</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">%95</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">-</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="source-2"><span class="CharOverride-1">المصدر: </span>الجدول من إعداد الباحثة بالاستناد إلى
+                    (منظمة أطباء بلا حدود، 2025، 6)</div>
+                <p>يُظهر الجدول رقم (4) الارتفاع في معدلات إشغال الأسرة والفجوة الموجودة - باستثناء مستشفى حيدان بصعدة
+                    والذي يعزى الانخفاض فيه جزئيًا إلى تكاليف النقل المرتفعة التي تحد من قدرة المرضى على الوصول إلى
+                    مرافق الرعاية وذلك بحسب ما ورد في التقرير. أيضاً، يُظهر الجدول حجم الخدمات الصحية المقدمة وحجم
+                    الاحتياجات الفعلية في الميدان، وهو ما يُبرز حجم التحديات التي يواجهها النظام الصحي في اليمن، حيث
+                    تعاني العديد من المستشفيات والمراكز الصحية من محدودية الموارد البشرية والطبية وضعف الطاقة
+                    الاستيعابية مقارنةً بالأعداد المتزايدة من المرضى. تكشف هذه المؤشرات عن عدم كفاية الخدمات المتاحة
+                    للتعامل مع الأعباء الصحية المتنامية الناجمة عن سوء التغذية والأمراض المصاحبة لها؛ الأمر الذي يضع
+                    الخدمات الصحية في اليمن أمام تحدٍ كبير وعاجل يتطلب مواجهة ومعالجة طارئة وعاجلة.
+                </p>
+
+                <h4 class="Heading-4">3-2-2. قلة الكادر المؤهل</h4>
+                <p>أسهمت الحرب المستمرة في اليمن منذ العام 2015م في استنزاف الكوادر الصحية بشكل كبير في اليمن نتيجة
+                    مغادرة العديد من الأطباء والعاملين الصحيين الأجانب والعرب الذين اضطروا إلى مغادرة البلاد لأسباب
+                    أمنية في معظمها، إضافةً إلى هجرة ونزوح أعداد متزايدة من الكوادر الصحية اليمنية المؤهلة إلى داخل
+                    البلاد - مناطق آمنة ومستقرة نسبيًا - وخارجها. لقد أدى هذا النزيف المستمر في رأس المال البشري الصحي
+                    إلى تفاقم العجز في القوى العاملة الصحية، وإضعاف قدرة المستشفيات والمراكز الصحية على تلبية الاحتياجات
+                    المتزايدة للسكان؛ الأمر الذي انعكس في تراجع إمكانية حصول المرضى على الخدمات الصحية الأساسية
+                    والمتخصصة.
+                </p>
+                <p>علاوةً على ذلك، فقد تم فقدان عدد من الكوادر الصحية بسبب الحرب، وقد وثقت 35 غارة جوية شنت على 32 منشأة
+                    صحية بين العامين 2015 و2018م، أسفرت عن مقتل ما لا يقل عن 31 مدنيًا وعاملًا طبيًا، وإصابة 56 مدنيًا
+                    وعاملًا طبيًا في 10 محافظات، هي: أمانة العاصمة، وعمران، وحجة، والحديدة، والجوف، ولحج، ومأرب، وصعدة
+                    وصنعاء، وتعز (مواطنة لحقوق الإنسان، 2020، 33). لقد تضاعفت مستويات الخسائر في أرواح الكوادر الطبية في
+                    اليمن، حيث أدت جائحة كورونا إلى وفاة 153 فردًا من الكوادر الطبية بحسب رابطة أطباء اليمن في المهجر
+                    حتى 25 أبريل 2020م وذلك منذ تفشي الفيروس مطلع 2020م، وقد أكدت الرابطة أن اليمن سجل النسبة الأعلى في
+                    المنطقة في وفيات الكادر الصحي جراء جائحة كورونا (السامعي، 2021).
+                </p>
+                <p>وحقيقةً، فقد مثّل هذ التحدي تحديًا إضافيًا إلى جانب انخفاض نسبة العاملين في المجال الصحي مقارنةً
+                    بالسكان بنسبة 12 عاملاً فقط لكل 10,000 شخص، وهو نقص كبير في نظر معيار منظمة الصحة العالمية الذي يوصي
+                    بـ 20: 10,000، كما أن هناك 37% من بين المستشفيات العاملة تفتقر إلى الأطباء المتخصصين لا سيما في
+                    التخصصات المهمة والدقيقة منها (مكتب تنسيق الشؤون الإنسانية، 2023، 56).
+                </p>
+
+                <h4 class="Heading-4">4-2-2. صعوبة الوصول إلى الخدمة</h4>
+                <p>يعاني العديد من السكان في اليمن من صعوبة الوصول إلى الأماكن المخصصة للحصول على الخدمات الطبية نتيجةً
+                    لعدة أسباب أهمها بُعد أماكن تواجد هذه المرافق الصحية عن السكان. في دراسة تتعلق بتقديرات الوصول إلى
+                    خدمات مرافق الرعاية الصحية لنحو (275) مستشفى و (4,767) مركز صحي في عموم اليمن شملتهم الدراسة، وجد أن
+                    نحو 8.8 مليون فرد بنسبة 30.6% يحتاجون إلى حوالي نصف ساعة للوصول إلى أقرب مرفق صحي باستخدام وسائل
+                    مواصلات، من إجمالي عدد السكان البالغ نحو 28.7 مليون نسمة، ونحو 12 مليون فرد بنسبة 42.4% يحتاجون إلى
+                    قطع مسافة حوالي ساعة للوصول إلى المستشفيات العامة والتي قد تعمل بكامل طاقتها وقد لا تعمل إلا بجزء من
+                    طاقتها الوظيفية (غانم، 2024، 8).
+                </p>
+                <p>تبين هذه الإحصاءات والمؤشرات صعوبة وصول السكان إلى الخدمات الصحية الأساسية في العديد من المناطق؛
+                    الأمر الذي ينعكس سلبًا على الوضع الصحي العام، ويؤدي إلى تعريض حياة عدد كبير من الأفراد للخطر، إما من
+                    خلال تدهور حالتهم الصحية أو تفاقمها بشكل أكبر. يستدعي ذلك ضرورة إعادة النظر في التوزيـع الجغرافي
+                    للمرافق الصحية، بما يضمن تغطية المناطق الأكثر احتياجًا، وتعزيز العدالة في الحصول على الخدمات الصحية.
+                </p>
+
+                <h4 class="Heading-4">5-2-2. ضعف الخدمات الطبية المقدمة للنازحين</h4>
+                <p>تسببت الحرب في اليمن إلى وجود حالة نزوج كبيرة جدًا لعدد كبير من السكان معظمهم من النساء، والأطفال،
+                    وكبار السن، وذوي الإعاقة، اضطروا إلى العيش في بيئات غير صحية أدت إلى تفشي العديد من الأمراض بين
+                    أوساطهم، هذا بالإضافة إلى الأمراض السابقة التي يعانون منها. وفي الوقت الذي تتزايد فيه احتياجات
+                    النازحين في المنازل والمخيمات بشكل كبير نتيجةً لتزايد أعدادهم حيث يوجد أكثر من ثلاثة ملايين نازح
+                    يتوزعون في 13 محافظة (عدن، لحج، الضالع، أبين، تعز، الجوف، مأرب، شبوة، حضرموت، المهرة، سقطرى،
+                    الحديدة، حجة) في (105) مديرية و(646) مخيماً و(927) تجمعًا سكانيًا، تزداد احتياجات هؤلاء النازحين
+                    للخدمات الصحية، وقد تمثلت هذه الاحتياجات في الشكل في الصفحة التالية.
+                </p>
+
+                <figure class="mobile-view-4 modify-margin-top">
+                    <figcaption class="study-figcaption modify-margin">شكل <span>(1)</span><br>
+                        يوضح حجم الاحتياج الصحي للنازحين</figcaption>
+                    <img src="{% static 'imgs/health_situation_in_yemen-1.png' %}" alt="صورة الشكل 1"
+                        class="fig-imge-4">
+                </figure>
+                <div class="source-2"><span class="CharOverride-1">المصدر: </span>الشكل من إعداد الباحثة بالاستناد إلى
+                    (غانم، 2024، 11)</div>
+                <p>من خلال الشكل السابق رقم (1)، يتضح أن النزوح يمثل تحديًا مضاعفًا وجديدًا أمام القطاع الصحي في اليمن،
+                    لا سيما أنه يمس فئات تُعد الأكثر احتياجًا للخدمات الصحية المختلفة. كما أن هذه الفئات تتوزع في أماكن
+                    متعددة وكثيرة، وغالبًا ما تكون غير مهيأة لاستقبالهم أو لتوفير الحد الأدنى من الخدمات الأساسية، مما
+                    يعني تفاقم الضغط على النظام الصحي، وصعوبة الاستجابة للاحتياجات المتزايدة بشكل فعال.
+                </p>
+
+                <h3 class="Heading-3">3-2. التجارب العالمية الرائدة في المجال الصحي</h3>
+                <p>تمثل التجارب العالمية في تطوير الأنظمة الصحية مصدرًا مهمًا للاستفادة من الممارسات الناجحة التي أسهمت
+                    في تحسين جودة الخدمات الصحية، وتعزيز كفاءة النظم الصحية، وتحقيق التغطية الصحية الشاملة. لقد استطاعت
+                    العديد من الدول، رغم اختلاف ظروفها الاقتصادية والديموغرافية، بناء أنظمة صحية فعالة من خلال تبني
+                    سياسات قائمة على التخطيط الاستراتيجي، والاستثمار في الموارد البشرية، وتوظيف التقنيات الحديثة، وتعزيز
+                    الحوكمة والتمويل المستدام. وتكتسب هذه التجارب أهمية خاصة بالنسبة للدول التي تواجه تحديات صحية معقدة،
+                    إذ تُسهم في استخلاص الدروس، وتحديد الممارسات التي يمكن مواءمتها مع الواقع المحلي، بما يدعم جهود
+                    إصلاح القطاع الصحي.
+                </p>
+                <p>وفي هذا السياق، يستعرض هذا البحث ثلاث تجارب دولية رائدة، هي: تايوان، التي نجحت في بناء نظام تأمين صحي
+                    وطني شامل يعتمد على التقنيات الرقمية ويحقق تغطية واسعة للسكان؛ وكوريا الجنوبية، التي حققت نقلة نوعية
+                    في خدماتها الصحية من خلال التكامل بين التأمين الصحي والتكنولوجيا الطبية والحوكمة الفاعلة؛ وسويسرا،
+                    التي تُعد نموذجًا متميزًا في تقديم خدمات صحية عالية الجودة من خلال نظام تأمين صحي إلزامي يقوم على
+                    المنافسة المنظمة بين شركات التأمين مع المحافظة على العدالة في الحصول على الخدمات. ويهدف استعراض هذه
+                    التجارب إلى الوقوف على أبرز السياسات والإجراءات التي أسهمت في نجاحها، واستنباط الدروس التي يمكن
+                    الاستفادة منها في تطوير النظام الصحي في اليمن، مع مراعاة الخصوصية الاقتصادية، والاجتماعية، والمؤسسية
+                    للبلاد.
+                </p>
+                <h4 class="Heading-4">1-3-2. تجربة تايوان</h4>
+                <p>تحتل تايوان المرتبة الأولى في مؤشر الرعاية الصحية العالمي، حيث تنفق نحو 2,400 دولار على الفرد سنوياً
+                    في مجال الرعاية الصحية، وتتميز بتغطية شاملة للمواطنين والمقيمين فيها. تبنت الحكومة التايوانية نظام
+                    تأمين صحي وطني شامل في مارس 1995م، ويتولى إدارته مكتب التأمين الصحي الوطني التابع لوزارة الصحة
+                    والرعاية الاجتماعية، وقد شمل هذا النظام التأمين على العمال، وموظفي الحكومة، والمزارعين، والصيادين.
+                    عمل نظام التأمين الصحي الوطني على دمج جميع الأنظمة التأمينية الصغيرة في نظام تأمين وطني واحد، تمثلت
+                    أهدافه الرئيسية في تحسين كفاءة نظام الرعاية الصحية التايواني، وتحسين العدالة الاجتماعية من خلال
+                    زيادة التغطية الصحية (Wu, Tai-Yin et al, 2010, p116).
+                </p>
+                <p>وبموجب القانون، يجب على كل مواطن تايواني مقيم إقامة رسمية، أو كل أجنبي مقيم في تايوان بشهادة إقامة
+                    أجنبية، التسجيل في البرنامج، بغض النظر عن العمر، أو الجنس، أو الحالة الوظيفية. يستمر هذا البرنامج
+                    مدى الحياة، ولا يجوز لأي شخص الانسحاب منه تعسفيًا، باستثناء من يفقدون أهليتهم للتأمين، مثل (من
+                    يتنازلون عن جنسيتهم التايوانية، أو ينتقلون للعيش في الخارج، أو تنتهي صلاحية شهادة إقامتهم الأجنبية،
+                    أو من يُفقدون). يُمول برنامج التأمين الصحي الوطني بشكل رئيسي من أقساط التأمين التي يتقاسمها المؤمَّن
+                    عليهم، وأصحاب العمل، والحكومة، وتُستخدم أقساط التأمين التي تتلقاها إدارة التأمين الصحي الوطني
+                    لمساعدة المؤمَّن عليهم في تغطية نفقات الرعاية الصحية (Handbook of Taiwan’s National Health
+                    Insurance, 2022, p7).
+                </p>
+                <p>تتولى وزارة الصحة والرعاية الاجتماعية التايوانية، إلى جانب 22 مكتبًا صحيًا على مستوى المدن
+                    والمقاطعات، الإدارة الرئيسية للرعاية الصحية الشخصية في تايوان. تُنفذ برامج حكومية لحماية وتعزيز
+                    الصحة في المجتمعات المحلية بشكل دوري لتعزيز صحة السكان، تشمل مكافحة الأمراض المعدية والمزمنة،
+                    والاستجابة للأوبئة، والتطعيم، والكشف عن الأمراض، والإقلاع عن التدخين. إضافةً إلى ذلك، تُنظم مجالات
+                    أوسع لخدمة الصحة العامة، وهي الصحة المهنية والبيئية والحيوانية، من قبل وزارة العمل، ووزارة البيئة،
+                    ووزارة الزراعة على التوالي.
+                </p>
+                <p>يغطي التأمين الصحي الاستشارات والعلاجات الطبية التي يقدمها جميع الأطباء، والعيادات، والمستشفيات
+                    تقريبًا لجميع سكان تايوان، كما يُغطي خدمات صحية شاملة تشمل زيارات العيادات الخارجية، والرعاية
+                    الداخلية، وعلاج الأسنان، والطب الصيني التقليدي، وغسيل الكلى، والأدوية الموصوفة لمواطني تايوان
+                    والمقيمين فيها (Tsai, Feng-Jen J. et al, 2024, p1).
+                </p>
+                <h5 class="Heading-5">1-1-3-2. مميزات التجربة التايوانية</h5>
+                <p>يتميز نظام الرعاية الصحية في تايوان بوجود نظام دفع موحد تديره الإدارة الوطنية للتأمين الصحي، ويوفر
+                    تغطية صحية شاملة لما يقارب 99% من السكان، مع سهولة الوصول إلى الخدمات الصحية وقصر فترات الانتظار.
+                    يشمل النظام مجموعة واسعة من الخدمات عالية الجودة، مثل: خدمات العيادات الخارجية، والأدوية، وإعادة
+                    التأهيل، والطب الصيني التقليدي، والرعاية الصحية للمرضى الداخليين. يعتمد تمويل التأمين الصحي بشكل
+                    أساسي على الرواتب، حيث بلغ قسط التأمين 4.69% عام 2016م، ويتحمل الموظفون 20% من قيمته، وأصحاب العمل
+                    70%، والحكومة 10%. يتميز النظام بانخفاض المدفوعات المشتركة والتكاليف الإدارية التي لا تتجاوز نحو 2%
+                    من إجمالي الإنفاق الصحي، إضافةً إلى وجود نظام فعال لإدارة المطالبات والبيانات الصحية لدعم البحث
+                    العلمي. يُسهم في نجاح النظام المشاركة الفاعلة لمختلف الجهات المعنية، بما في ذلك مقدمو الرعاية
+                    الصحية، والجمعيات المهنية، ومنظمات حقوق المرضى، والنقابات العمالية، ومنظمات المجتمع المدني (Cheng,
+                    Yawen, 2016, p22). تتميز تايوان بنظام تأمين صحي وطني قوي يتسم بالآتي:
+                <ul>
+                    <li>يحظى النظام بنسبة قبول عالية جدًا بين التايوانيين نتيجة لسهولة الوصول، حيث يمكن للمواطنين
+                        التايوانيين زيارة أي طبيب دون الحاجة إلى تحويل. كما يمكنهم التوجه مباشرةً إلى أي مستشفى من
+                        المستشفيات حسب رغبتهم.</li>
+                    <li>يغطي النظام جميع الخدمات التي يمكن أن يقدمها تقريبًا من طب الأسنان إلى الولادة، ومن الطب الغربي
+                        إلى الطب الصيني التقليدي، ومن الخدمات الوقائية إلى الرعاية المنزلية لكبار السن، «هي رعاية رخيصة
+                        ووفيرة» هو أفضل وصف لنظام التأمين الصحي الوطني التايواني.</li>
+                    <li>لا توجد عادةً أوقات انتظار للمرضى في النظام التايواني حيث يمكن للمرضى مراجعة أي أخصائي يختارونه
+                        خلال ساعات العمل الرسمية.</li>
+                    <li>بفضل نظام التأمين الموحد، تنخفض تكلفة التأمين الصحي في تايوان، حيث يتميز النظام بإحدى أدنى
+                        التكاليف الإدارية في العالم، وعادةً ما تقل عن 2% من إجمالي الإنفاق على الرعاية الصحية. كل عام،
+                        تتفاوض وزارة الصحة مع الأطباء والمستشفيات لوضع الميزانية العامة، كما يوجد نظام مراجعة من قبل
+                        لجنة تختص بالسجلات الطبية لخفض تكاليف الرعاية الصحية، مع الحفاظ على جودتها.</li>
+                    <li>يُعد الانضمام إلى نظام التأمين الصحي الوطني إلزاميًا على جميع المواطنين في تايوان، باستثناء
+                        السجناء أو الأشخاص الذين غادروا تايوان. وتبلغ نسبة التغطية حوالي 99%. يشمل التأمين الصحي الوطني
+                        المواطنين التايوانيين المقيمين في الخارج، والذين يحتفظون بتسجيل إقامتهم في تايوان، وهم ملزمون
+                        بدفع قسط التأمين.</li>
+                    <li>تُحفظ بيانات مطالبات التأمين الصحي الوطني والبيانات الإدارية في وزارة الصحة، كما يحتفظ المعهد
+                        الوطني لأبحاث الصحة بقاعدة بيانات كاملة منذ تاريخ بدء العمل بالتأمين الصحي الوطني لأغراض البحث.
+                        يساعد النظام أيضًا مسؤولي الصحة العامة على مراقبة آثار تنفيذ السياسات (Wu, Tai-Yin et al,2010,
+                        p117).</li>
+                </ul>
+                </p>
+                <p>وعلى الرغم من كل هذه المميزات لنظام الرعاية الصحية في تايوان، إلا أن الأمر لا يخلو من وجود بعض
+                    السلبيات
+                    والتحديات التي تواجه هذا النظام والمتمثلة في الآتي:</p>
+                <h5 class="Heading-5 rwanda">2-1-3-2. تحديات التجربة التايوانية</h5>
+                <ul>
+                    <li>ضعف نظام الإحالة: حيث إن غياب الجهة الرقابية يعني عدم وجود آلية للتحقق من مدى استخدام
+                        التايوانيين للرعاية الصحية التخصصية بالشكل الأمثل. هناك العديد من البرامج الجارية التي أطلقتها
+                        هيئة التأمين الصحي الوطنية لحل مشكلة ضعف دور الجهة الرقابية في نظام الإحالة، وأحدها هو تقديم خصم
+                        على المساهمة في الدفع للمرضى المحالين من قبل أطباء الأسرة إلى أخصائيين في المراكز الطبية
+                        بالمستشفيات.</li>
+                    <li>توجد مشاكل مالية كبيرة في تايوان كالعديد من البلدان. وحاليًا، لا تحصل هيئة التأمين الصحي الوطنية
+                        التايوانية على ما يكفي من الأموال من أقساط التأمين لتغطية كامل الرعاية الصحية التي تقدمها
+                        المستشفيات والعاملون في مجال الرعاية الصحية. غالبًا ما تضطر الحكومة إلى توفير أموال إضافية
+                        للحفاظ على استمرارية النظام، وتزداد المشكلة تعقيداً بسبب السياسة لأن أي زيادة في الأقساط ستتطلب
+                        موافقة المجلس التشريعي (البرلمان) (Wu, Tai-Yin et al, 2010, p118).</li>
+                    <li>تواجه تايوان تحديات ناجمة عن شيخوخة السكان، وارتفاع معدلات الإصابة بالأمراض المزمنة، مما أدى إلى
+                        زيادة الوفيات وإجهاد موارد الرعاية الصحية.</li>
+                    <li>تسبب تغير المناخ في تايوان في ارتفاع درجات الحرارة، وتغير أنماط هطول الأمطار، وزيادة تواتر
+                        الظواهر الجوية المتطرفة، وقد أثر ذلك على الصحة العامة. رغم الجهود الحثيثة التي بذلتها تايوان
+                        لمكافحة تغير المناخ، إلا أن استجابة قطاع الرعاية الصحية كانت بطيئة. كما أن المستشفيات تُسهم بشكل
+                        كبير في انبعاثات غازات الاحتباس الحراري، مما يستدعي مراقبة السياسات وتبني ممارسات صديقة للبيئة.
+                    </li>
+                    <li>يواجه نظام الرعاية الصحية في تايوان تحديات في القوى العاملة، حيث يُعاني الممرضون من مخاطر عالية،
+                        وضغوطات كبيرة، وأجور منخفضة، وساعات عمل طويلة، مما يؤدي إلى انخفاض معدل ممارستهم للمهنة. كما
+                        يؤثر التمويل المحدود للمستشفيات على التوظيف، مما يُؤدي إلى إرهاق الموظفين. في الوقت نفسه، يتوزع
+                        الأطباء بشكل غير متساوٍ بين المناطق الريفية والحضرية، مما يُؤدي إلى عدم المساواة في الرعاية
+                        الصحية بين المجتمعات.</li>
+                    <li>يواجه النظام الصحي في تايوان نقص الاستثمار في النتائج الصحية طويلة الأجل؛ إذ يُنظر إلى الإنفاق
+                        قصير الأجل على أنه تكلفة وليس استثمارًا، ما يُحد من الابتكار. كما أنه لا تسمح الميزانيات الثابتة
+                        بإجراء تعديلات لتلبية الاحتياجات الصحية المتغيرة أو التطورات التكنولوجية، مما يحد من قدرة
+                        المؤسسات على الاستثمار في المستقبل.</li>
+                    <li>أدت قضايا الشفافية والنقاشات حول ترتيب أولويات القيم الاجتماعية المختلفة إلى تآكل ثقة الجمهور
+                        بالنظام الصحي إلى حد ما. ومع ذلك، يتزايد الإجماع على ضرورة وجود إطار قانوني مناسب لإدارة
+                        القرارات الصحية كضرورة لاستدامة النظام الصحي على المدى الطويل (Tsai, Feng-Jen J. et al, 2024,
+                        p4).</li>
+                    <li>تقلص دور الحكومة في توفير خدمات الرعاية الصحية وتزايد الخصخصة والتوجه الربحي لدى مقدمي خدمات
+                        الرعاية الصحية (Cheng, Yawen, 2016, p28, 29).</li>
+                </ul>
+
+                <h4 class="Heading-4">2-3-2. تجربة كوريا الجنوبية</h4>
+                <p>تحتل كوريا الجنوبية المرتبة الثانية في مجال الرعاية الصحية، حيث حققت تقدمًا هائلاً في مجال
+                    التكنولوجيا الطبية وإمكانية الوصول إلى الرعاية المتخصصة، حيث شهد الوضع الصحي في كوريا تحسنًا ملحوظًا
+                    خلال العقود القليلة الماضية. ففي عام 2021م، بلغ متوسط ​​العمر المتوقع عند الولادة 83.6 عامًا (80.5
+                    عامًا للرجال، و86.6 عامًا للنساء)، مما يدل على زيادة مطردة عامًا بعد عام منذ سبعينيات القرن الماضي.
+                    ومنذ عام 2004م، تجاوز متوسط ​​العمر المتوقع عند الولادة في كوريا متوسط ​​دول منظمة التعاون الاقتصادي
+                    والتنمية، سواءٌ من حيث العدد المطلق أو معدل الزيادة (Kang, Minah et al, 2024, p12). ويمكن توضيح ذلك
+                    بشكل أكبر وذلك من خلال الشكل في الصفحة التالية.
+                </p>
+                <figure class="mobile-view-4">
+                    <figcaption class="study-figcaption modify-margin">شكل <span>(2)</span><br>يوضح متوسط ​​العمر
+                        المتوقع عند الولادة بمرور الوقت في كوريا الجنوبية بحسب بيانات ​​منظمة التعاون الاقتصادي
+                        والتنمية، 1970-2021م</figcaption>
+                    <img src="{% static 'imgs/health_situation_in_yemen-2.png' %}" alt="صورة الشكل 2"
+                        class="fig-imge-4 modify-margin-top">
+                </figure>
+                <div class="source-2"><span class="CharOverride-1">المصدر: </span>الشكل من إعداد الباحثة بالاستناد إلى
+                    (Kang, Minah et al, 2024, p12) </div>
+                <p>في كوريا الجنوبية، يتكون نظام الأمن الصحي من ثلاثة أركان: برنامج التأمين الصحي الوطني، وبرنامج
+                    المساعدة الطبية، وبرنامج التأمين على الرعاية طويلة الأجل.
+                </p>
+                <ul>
+                    <li><span class="CharOverride-1">برنامج التأمين الصحي الوطني</span><br>
+                        يتميز بتغطية شاملة لجميع المواطنين، وقد دخل حيز التنفيذ في ديسمبر 1963م حين أُلزمت جميع الشركات
+                        التي يزيد عدد موظفيها عن 500 موظف بتوفير برنامج للتأمين الصحي، وتم إنشاء جمعيات تأمين صحي
+                        منفصلة. وفي عام 2000م، تم دمج جميع جمعيات التأمين الصحي في جهة تأمين واحدة، هي البرنامج الوطني
+                        للتأمين الصحي، والذي تتم الإجراءات فيه كما هو موضح في الشكل الآتي:
+                        <figure class="mobile-view-4">
+                            <figcaption class="study-figcaption modify-margin">شكل <span>(3)</span><br> يوضح إجراءات
+                                التأمين
+                                الصحي الوطني في كوريا الجنوبية</figcaption>
+                            <img src="{% static 'imgs/health_situation_in_yemen-3.png' %}" alt="صورة الشكل 3"
+                                class="fig-imge">
+                        </figure>
+                        <div class="source-2"><span class="CharOverride-1">المصدر: </span>الشكل إعداد الباحثة بالاستناد
+                            إلى
+                            (Song, Young J,2009, p208)</div>
+                        <p>ويتكون برنامج التأمين الصحي الوطني من ثلاثة مصادر تمويل: الاشتراكات، والإعانات الحكومية،
+                            والرسوم
+                            الإضافية على التبغ. المصدر الأول هو المدفوعات (الاشتراكات) التي يدفعها المؤمن عليهم. يُطلب
+                            من
+                            الأفراد المؤمن عليهم من الموظفين المساهمة بنسبة 5.08% من رواتبهم، حيث يشترك في دفع هذا
+                            المبلغ كل من
+                            صاحب العمل والموظف. أما اشتراكات الأفراد المؤمن عليهم من أصحاب الأعمال الحرة، فتحدد بناءً
+                            على مستوى
+                            دخلهم. تُساهم الحكومة الوطنية بنسبة 14% من إجمالي الإيرادات السنوية المتوقعة، والتي تتكون من
+                            اشتراكات المؤمن عليهم في برنامج التأمين الصحي الوطني. المصدر الثالث للتمويل هو الرسوم
+                            الإضافية على
+                            التبغ، والتي تُشكل 6% من إجمالي الإيرادات السنوية المتوقعة.
+                        </p>
+                    </li>
+                    <li><span class="CharOverride-1">برنامج المساعدة الطبية</span><br>
+                        يغطي هذا البرنامج حوالي 3.7% من إجمالي السكان، وقد أُنشئ عام 1979م لدعم الأسر ذات الدخل المنخفض
+                        بعد إصدار قانون المساعدة الطبية عام 1977م. وبموجب هذا البرنامج، تدفع الحكومة جميع النفقات الطبية
+                        للمرضى غير القادرين على دفع تكاليف الرعاية الصحية. يتم تمويل هذا البرنامج بشكل مشترك من قبل
+                        الحكومة المركزية والحكومات المحلية، وتضع وزارة الصحة والرعاية الاجتماعية معايير المستفيدين
+                        وتعدلها سنويًا، كما تختار الحكومات المحلية المستفيدين بناءً على الشروط التي تحددها الوزارة.
+                    </li>
+                    <li class="li-top-margin"><span class="CharOverride-1">برنامج التأمين على الرعاية طويلة
+                            الأجل</span><br>
+                        أطلقت الحكومة برنامج التأمين على الرعاية طويلة الأجل في يوليو 2008م في عدة مناطق في أنحاء
+                        البلاد، وهو نظام تأمين اجتماعي يغطي حاليًا 3.8% من كبار السن الكوريين. يُموّل هذا البرنامج من
+                        خلال اشتراكات التأمين على الرعاية طويلة الأجل التي يدفعها المؤمَّن عليه، والإعانات الحكومية،
+                        والمساهمات التي يدفعها المستفيدون (Song, Young J, 2009, p207-209).
+                        <p class="li-p">لقد فوّضت وزارة الصحة والرعاية الاجتماعية مهمة إدارة نظام التأمين الصحي الوطني
+                            إلى هيئتين شبه
+                            حكوميتين: هيئة التأمين الصحي الوطني، وهيئة مراجعة وتقييم التأمين الصحي، مع احتفاظها في الوقت
+                            نفسه بسلطة غير مباشرة عليه. وفي ظل نظام التأمين الصحي ذي الممول الواحد، أصبح من الممكن جمع
+                            بيانات الاستخدام لجميع السكان. تبذل هيئة مراجعة وتقييم التأمين الصحي جهودًا لتحسين جودة
+                            الخدمات الصحية من خلال تزويد كل من مقدمي الخدمات الصحية والمستفيدين منها بالمعلومات المستقاة
+                            من قاعدة بيانات المطالبات (Kwon, Soonman et al, 2015, p13).
+                        </p>
+                    </li>
+                </ul>
+
+                <h5 class="Heading-5">1-2-3-2. مميزات تجربة كوريا الجنوبية</h5>
+                <P>يمكن الحديث عن أهم مميزات التجربة الكورية الجنوبية في ضوء البيانات والمعلومات السابقة الذكر وذلك على
+                    النحو الآتي:
+                <ul>
+                    <li>انتقلت كوريا من نظام متعدد الجهات الممولة إلى نظام موحد ذي جهة ممولة وحيدة.</li>
+                    <li>تتميز كوريا بنظام الرعاية الصحية الأولية والذي توليه اهتمامًا كبيرًا.</li>
+                    <li>في كوريا، يُعد الطب الجينومي مجالًا مزدهرًا وشائعًا، حيث تمتلك كوريا، فيما يتعلق بالبحوث
+                        الجينومية، أكبر بنك حيوي في آسيا، والذي يُعد أحد أكبر البنوك في العالم.</li>
+                    <li>يعمل نظام سداد تكاليف الرعاية الصحية الأولية في كوريا بشكل أساسي وفق نموذج الدفع مقابل الخدمة،
+                        والذي يُغطي أكثر من 90% من تكاليف الرعاية الطبية.</li>
+                    <li>تم إنشاء نظام تأمين اجتماعي شامل يوفر حماية أساسية ضد مخاطر المرض لجميع السكان. لقد تم إنشاء هذا
+                        النظام بنجاح من ثلاثة جوانب: إطاره الزمني القصير، وتكلفته المنخفضة، ونهجه التدريجي.</li>
+                    <li>يُعد تقديم الرعاية الصحية من خلال الحكومة الإلكترونية إحدى الاستراتيجيات التي تتبعها كوريا لضمان
+                        الوصول إلى رعاية صحية عالية الجودة. ففي عام 2010م، صُنفت بلدية سيول كأفضل مدينة عالمية في مجال
+                        الحكومة الإلكترونية.</li>
+                    <li>يوفر نظام الرعاية الصحية في كوريا سهولة الوصول وحرية الاختيار للخدمات الطبية.</li>
+                    <li>تُعد كوريا من الدول القليلة التي نجحت في الانتقال من الصعوبات الاقتصادية إلى التنمية الاقتصادية
+                        السريعة.</li>
+                    <li>تُدمج بيانات المطالبات الناتجة في قاعدة بيانات التأمين الصحي، مما يوفر موردًا قيّمًا لإجراء
+                        دراسات متنوعة تتعلق بالرعاية الصحية الأولية.</li>
+                    <li>تتمتع كوريا بنظام تأمين صحي وطني شامل، حققت من خلاله تغطية صحية شاملة لجميع السكان في البلاد.
+                    </li>
+                </ul>
+                </P>
+
+                <h5 class="Heading-5">2-2-3-2. تحديات تجربة كوريا الجنوبية</h5>
+                <p>سبق لنا الإشارة إلى ميزات عديدة يتمتع بها نظام الرعاية الصحية في كوريا الجنوبية، إلا أن الأمر لا يخلو
+                    من تحديات حقيقية تواجهها التجربة الصحية في كوريا والتي عملت بشكل مستمر على التخفيف من حدتها أو
+                    التقليل من آثارها. ويمكن أن نشير إلى بعض هذه التحديات على النحو الآتي:
+                <ul>
+                    <li>ارتفع متوسط ​​العمر المتوقع، وتسارعت وفقًا لذلك وتيرة شيخوخة السكان بشكل حاد. وبحلول نهاية عام
+                        2024م، تجاوزت نسبة كبار السن 20% من إجمالي السكان، مما يُشير إلى دخول كوريا الجنوبية في مرحلة
+                        مجتمع مُسن للغاية. ونتيجةً لذلك، يتزايد عبء الأمراض المزمنة بإطراد مع مرور الوقت نتيجة تزايد
+                        أعداد كبار السن.
+                    </li>
+                    <li>يتعارض نموذج الدفع مقابل الخدمة مع السمات الأساسية للرعاية الأولية، التي تُؤكد على الإدارة
+                        المتكاملة والمستمرة للمرضى. إضافةً إلى ذلك ولأن التعويضات مرتبطة ارتباطًا مباشرًا بحجم الخدمات،
+                        فإنها تُشجع المرضى على زيارة مؤسسات الرعاية الصحية بشكل مُتكرر، في حين تفتقر إلى الحوافز لتعزيز
+                        الصحة والرعاية الوقائية. يُشكل الحافز لزيادة حجم الخدمات مشكلة معقدة لا يمكن حلها بسهولة بسبب
+                        انخفاض معدلات التعويضات، بالتالي تبقى النفقات التي يتحملها المرضى من جيوبهم مرتفعة، مما يؤدي إلى
+                        انتشار استخدام التأمين الصحي الخاص.
+                    </li>
+                    <li>على الرغم من أن نظام التأمين الصحي الوطني وهيئة مراجعة التأمين الصحي يقدمان مجموعات بيانات مخصصة
+                        ذات بنية متشابهة، فمن المهم إدراك أن مجموعات بيانات العينة الخاصة بهما تختلف بسبب اختلاف أساليب
+                        التقسيم الطبقي وأخذ العينات (Chung-Nyun, Kim and Seok-Jun, Yoon, 2025, p4, 14).
+                    </li>
+                    <li>مع انخفاض عدد السكان في سن العمل نتيجة لانخفاض معدلات المواليد، تعاني كوريا الجنوبية بالفعل من
+                        نقص في القوى العاملة في قطاعي الرعاية الصحية والصحة العامة، وتقلص القاعدة الضريبية التي تشكل
+                        أساس تمويل نظام التأمين الصحي الوطني.
+                    </li>
+                    <li>تتعارض التغيرات الديموغرافية مع النظام الصحي الكوري الحالي الذي يركز على الرعاية العاجلة. يُنقل
+                        المرضى الذين يحتاجون إلى إعادة تأهيل إلى مستشفيات الرعاية طويلة الأجل، والتي لا تقدم الرعاية
+                        المناسبة أو القيمة المرجوة مقابل أموال المرضى. يشكل هذا تهديدًا لقدرة النظام الصحي على توفير
+                        رعاية عالية الجودة بشكل مستدام، ولمرونته في مواجهة الصدمات المستقبلية، مثل جائحة أخرى أو الآثار
+                        الصحية لتغير المناخ.
+                    </li>
+                    <li>على الرغم من وجود نظام إداري قائم على تكنولوجيا المعلومات والاتصالات، وإمكانية الوصول إلى
+                        البيانات الطبية الضخمة، وارتفاع معدل انتشار تكنولوجيا المعلومات والاتصالات، ستظل الفئات الضعيفة
+                        أكثر عزلة بسبب فجوة المعلومات وانخفاض مستوى المعرفة الرقمية (Kang, Minah et al, 2024, p70).
+                    </li>
+                    <li>ينبغي معالجة التفاوتات الإقليمية في الوصول إلى خدمات الرعاية الطبية في كوريا الجنوبية. فبسبب
+                        استراتيجيات تعظيم الربح في القطاع الطبي، تقع معظم المرافق الطبية الخاصة في المناطق الحضرية، حيث
+                        يتواجد 92.1% من الأطباء و90.8% من أسرة المستشفيات في هذه المناطق، بينما يعيش 79.7% فقط من السكان
+                        فيها (Kwon, Soonman et al, 2015, p1).
+                    </li>
+                </ul>
+                </p>
+
+                <h4 class="Heading-4">3-3-2. تجربة سويسرا</h4>
+                <p>سويسرا دولة أوروبية ذات دخل مرتفع، ويبلغ عدد سكانها حوالي 9 ملايين نسمة حسب تقديرات عام 2025م. تتمتع
+                    بإحدى أكثر الاقتصادات ازدهارًا في العالم، وتعرف باستقرارها السياسي وديمقراطيتها المباشرة، ويتميز
+                    نظام الرعاية الصحية فيها عن غيره من الأنظمة في الدول المتقدمة، حيث تم اعتماد قانون التأمين الصحي
+                    السويسري أخيرًا عن طريق استفتاء شعبي ليدخل حيز التنفيذ الكامل في عام 1996م. ووفقًا لمنظمة الصحة
+                    العالمية ومنظمة التعاون الاقتصادي والتنمية، تتمتع سويسرا بمؤشرات صحية ممتازة: فقد بلغ متوسط ​​العمر
+                    المتوقع عند الولادة 84.5 عامًا في عام 2024م (86.2 عامًا للنساء، و82.7 عامًا للرجال)، وهو من أعلى
+                    المعدلات عالميًا، كما أن «متوسط ​​العمر المتوقع بصحة جيدة» أعلى بعدة سنوات من متوسط ​​الاتحاد
+                    الأوروبي لتحتل بذلك المرتبة الخامسة عالميًا، كما أن معدلات وفيات الرضع والوفيات منخفضة للغاية.
+                </p>
+                <p>يتميز نظام إدارة الرعاية الصحية في سويسرا باللامركزية العالية، ويضم جهات فاعلة متعددة، وهي:
+                <ul>
+                    <li><span class="CharOverride-1">الحكومة الفيدرالية (الاتحاد): </span>تُوضع التشريعات والسياسات على
+                        مستوى الدولة، وتدير برامج الصحة الوطنية، وتقدم الدعم، كما تنظم المزايا، والأقساط، والتعريفات
+                        الطبية، ومعايير الجودة.</li>
+                    <li><span class="CharOverride-1">حكومات الكانتونات (26 كانتونًا): </span>تشرف الكانتونات على
+                        المستشفيات ومرافق الرعاية طويلة الأجل وتخطط لها، وترخص لممارسي الرعاية الصحية، وتراقب أسواق
+                        التأمين محليًا، وتنظم خدمات الصحة العامة، كما تشارك في تمويل البنية التحتية للمستشفيات، وتقدم
+                        دعمًا لأقساط التأمين للمقيمين ذوي الدخل المحدود.</li>
+                    <li><span class="CharOverride-1">شركات التأمين الصحي: </span>تلعب هذه الشركات دورًا شبه حكومي في
+                        تحديد الأقساط الخاصة سنويًا، كما تتفاوض على بعض التعريفات، مثل: (تعريفات العيادات الخارجية مع
+                        الأطباء، وتصنيفات التشخيصات)، وتراقب الاستخدام. ويجب على شركات التأمين إنفاق 80% على الأقل من
+                        الأقساط على الرعاية، وبالتالي 20% كحد أقصى على الإدارة والربـح.
+                    </li>
+                    <li><span class="CharOverride-1">الجمعيات المهنية وجماعات المصالح: </span>تتمتع سويسرا بجمعيات قوية
+                        تشارك في وضع السياسات الصحية.
+                    </li>
+                    <li><span class="CharOverride-1">المرضى والجمهور: </span>بفضل الديمقراطية المباشرة، يجب على الجمهور
+                        السويسري الموافقة على الإصلاحات الرئيسية. كما أن الحقوق القانونية للمرضى في سويسرا قوية؛ إذ يمكن
+                        للأفراد مقاضاة مقدمي الخدمات الصحية وشركات التأمين في المحاكم المدنية، مما يحفز على تقديم رعاية
+                        صحية عالية الجودة وضمان الشفافية (Switzerland’s Healthcare System, 2026, pp3-5).
+                    </li>
+                </ul>
+                </p>
+                <p>يتضح مما سبق أن نجاح نظام إدارة الرعاية الصحية في سويسرا يرتكز على توزيع واضح ومتوازن للمسؤوليات بين
+                    الحكومة الفيدرالية، والكانتونات، وشركات التأمين، والجمعيات المهنية، والمجتمع، بما يعزز الحوكمة
+                    التشاركية، ويرفع كفاءة تقديم الخدمات الصحية، ويضمن جودة الرعاية واستدامة النظام الصحي.
+                </p>
+
+                <h5 class="Heading-5 rwanda">1-3-3-2. مميزات التجربة السويسرية:</h5>
+                <ul>
+                    <li>يُعد نظام الرعاية الصحية في سويسرا نموذجًا لامركزيًا اتحاديًا للتغطية الشاملة، يجمع بين المنافسة
+                        في السوق الخاص والرقابة الحكومية الفعالة، ويخضع هذا النظام لقانون التأمين الصحي الاتحادي، ويشرف
+                        عليه المكتب الاتحادي للصحة العامة.</li>
+                    <li>يُلزم جميع المقيمين بعمل تأمين صحي أساسي، يُمول بشكل رئيسي من أقساط التأمين الفردية (مع دعم
+                        حكومي للفئات ذات الدخل المنخفض).</li>
+                    <li>يتميز النظام الصحي السويسري بارتفاع إنفاقه وكفاءته العالية، ففي عام 2024م، بلغت تكاليف الرعاية
+                        الصحية في سويسرا 97.1 مليار فرنك سويسري، ما يمثل 11.8% من الناتج المحلي الإجمالي.</li>
+                    <li>يتميز النظام الصحي السويسري باللامركزية، حيث تتوزع المسؤوليات بين المستويات الفيدرالية
+                        والكانتونية والبلدية للحكومة.</li>
+                    <li>تم إدخال تأمين مخصص للرعاية طويلة الأجل في عام 2022م (مُمول جزئيًا من ضريبة الرواتب الاجتماعية)،
+                        حيث يتم تقاسم تكاليف الشيخوخة لعدم تركها بالكامل على أقساط التأمين والمرضى.</li>
+                    <li>تتمتع سويسرا بمتوسط ​​عمر متوقع مرتفع عند الولادة، وانخفاض معدل الوفيات المبكرة الناجمة عن
+                        الأمراض غير المعدية.</li>
+                </ul>
+
+                <h5 class="Heading-5 rwanda">2-3-3-2. تحديات التجربة السويسرية: </h5>
+                <ul>
+                    <li>يُعد التأمين الصحي الاجتماعي إلزاميًا لجميع المقيمين في سويسرا، ويشمل مجموعة شاملة من خدمات
+                        الرعاية الصحية، إلا أنه يفتقر إلى الشفافية. فبينما يجمع حوالي 36% من الأموال من خلال أقساط
+                        التأمين الصحي الاجتماعي، تقدر نسبة تكاليف الرعاية الصحية التي يغطيها قانون التأمين الصحي
+                        الاجتماعي بحوالي 56%.</li>
+                    <li>يتمتع قطاع الرعاية الصحية في سويسرا بتوفير جيد نسبيًا للكوادر الطبية، حيث يحصل العاملون في مجال
+                        الرعاية الصحية على رواتب جيدة، ومع ذلك تواجه العديد من مؤسسات الرعاية الصحية صعوبة في توظيف
+                        أطباء جدد. وتتأثر بعض التخصصات والمناطق الريفية بشكل خاص. يعاني الممرضون من أعباء عمل ثقيلة
+                        نتيجةً لنقص الكوادر، والضغط الإداري، وعدم التوازن بين العمل والحياة.
+                    </li>
+                    <li>عادةً ما تتبنى سويسرا الأدوية والتقنيات الجديدة بسرعة نسبية، كما يتمتع جميع السكان بإمكانية
+                        الوصول إلى أحدث التقنيات والأدوية الطبية، ومع ذلك يواجه تبني الأدوية والتقنيات الجديدة تحديات
+                        متزايدة بسبب العقبات التنظيمية وصغر حجم السوق السويسرية.
+                    </li>
+                    <li>من المفترض أن تؤدي المنافسة بين مقدمي الخدمات، إلى جانب حرية اختيار المرضى لمقدمي الخدمات، إلى
+                        تحسين الجودة، حيث يسعى مقدمو الخدمات جاهدين لتلبية توقعات المرضى، وتحفز المنافسة على تحسين كلٍ
+                        من الجودة والكفاءة، ومع ذلك يعد تنسيق الخدمات محدودًا إلى حدٍ ما. يتجلى هذا بوضوح في تقديم
+                        الرعاية بعد الخروج من المستشفى، حيث يوجد ضعف في التنسيق بين رعاية المستشفى وخدمات العيادات
+                        الخارجية (Maurer, Matthias et al, 2022, pp3-7).
+                    </li>
+                    <li>غالبًا ما ينتقد النظام الصحي السويسري لكونه مجزأً (منعزلاً). وتبذل جهود لتكامل الرعاية، ولكنها
+                        تختلف من كانتون لآخر. أظهرت التقييمات بعض التحسينات، إلا أن التوسع في نطاق هذه التحسينات صعب عند
+                        تقسيم مصادر التمويل (Switzerland’s Healthcare System, 2026, p14).
+                    </li>
+                    <li>أدى الارتفاع المستمر في أقساط التأمين الصحي إلى جعل تكاليف الرعاية الصحية مصدر قلق وطني. فبعد
+                        الزيادة بنسبة 8.7% في عام 2024م، تلتها زيادة بنسبة 6% في عام 2025م، ثم زيادة بنسبة 4.4% في عام
+                        2026م، وصل متوسط ​​الأقساط الشهرية إلى 393.30 فرنك سويسري. هذا ينذر بخطر خلق عوائق مالية أمام
+                        الحصول على الرعاية الصحية.
+                    </li>
+                    <li>تمثل مشاكل الصحة النفسية تحديًا متزايدًا (Boes, Stefan et al, 2024,p1).</li>
+                    <li>يتضح من العرض السابق أن التجارب الصحية في كل من سويسرا، وكوريا الجنوبية، وتايوان تمتلك مجموعة من
+                        المقومات والممارسات التي أسهمت في تحقيق نتائج متقدمة على المستوى العالمي. وقد انعكس ذلك على
+                        ارتفاع كفاءة أنظمتها الصحية، وتحسن مؤشرات الأداء الصحي، وجودة الخدمات المقدمة، واتساع نطاق
+                        التغطية الصحية؛ الأمر الذي جعلها من التجارب الرائدة التي يمكن الاستفادة من خبراتها في تطوير
+                        الأنظمة الصحية والارتقاء بمستوى الخدمات. وحتى تعم الفائدة بشكل أكبر، يمكن أن نشير هنا إلى مقارنة
+                        لأهم مميزات الرعاية الصحية لهذه التجارب وذلك كما في الجدول الآتي:</li>
+                </ul>
+                <p class="table-caption-p">جدول <span>(5)</span><br> يوضح مقارنة بين التجارب الدولية في النظم الصحية</p>
+                <div class="table-wrapper add-padding">
+                    <table class="Table-Style" id="table005">
+                        <colgroup>
+                            <col class="_idGenTableRowColumn-20" />
+                            <col class="_idGenTableRowColumn-17" />
+                            <col class="_idGenTableRowColumn-18" />
+                            <col class="_idGenTableRowColumn-19" />
+                        </colgroup>
+                        <thead>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">المحور</p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">تجربة تايوان</p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">تجربة كوريا الجنوبية</p>
+                                </td>
+                                <td class="Table-Style Header">
+                                    <p class="Table-Header">تجربة سويسرا</p>
+                                </td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">نموذج النظام الصحي</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">نظام تأمين صحي وطني موحد. </p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">نظام تأمين صحي وطني متعدد الأركان (التأمين
+                                        الصحي الوطني، المساعدة الطبية، التأمين على الرعاية طويلة الأجل).</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">نظام تأمين صحي إلزامي لامركزي قائم على
+                                        المنافسة بين القطاعين العام والخاص مع رقابة حكومية فعالة.</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">التغطية
+                                        الصحية</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">تغطية شاملة تقارب 99%
+                                        من السكان والمقيمين.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">تغطية شبه شاملة للسكان مع دعم للفئات
+                                        الضعيفة وكبار السن.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">تغطية إلزامية لجميع المقيمين مع دعم حكومي
+                                        لذوي الدخل المحدود.</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">التمويل</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <ul class="hyphen">
+                                        <li>اشتراكات المؤمن عليهم.</li>
+                                        <li> أصحاب العمل.</li>
+                                        <li>الحكومة.</li>
+                                    </ul>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <ul class="hyphen">
+                                        <li>اشتراكات (5.08%).</li>
+                                        <li>دعم حكومي (14%).</li>
+                                        <li>رسوم إضافية (التبغ) (6%).</li>
+                                    </ul>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <ul class="hyphen">
+                                        <li>أقساط تأمين فردية.</li>
+                                        <li>دعم حكومي.</li>
+                                        <li>مساهمة الدخل المنخفض.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">إدارة النظام</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">إدارة مركزية عبر مكتب التأمين الصحي
+                                        الوطني.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">إدارة مركزية عبر وزارة الصحة وهيئات
+                                        التأمين والمراجعة.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">نظام لامركزي (فيدرالي، كانتونات،
+                                        بلديات،..).</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">جودة الخدمات</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">خدمات واسعة تشمل الطب الحديث والتقليدي مع
+                                        جودة مرتفعة.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">تطور كبير في التكنولوجيا الطبية وتحسن
+                                        مستمر في متوسط العمر المتوقع.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">جودة عالية جدًا ومؤشرات صحية تعد من الأعلى
+                                        عالميًا (متوسط عمر مرتفع جدًا).</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">إمكانية
+                                        الوصول
+                                        للخدمات</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">عالية جدًا مع حرية اختيار الطبيب دون
+                                        إحالة.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">جيدة لكن تتأثر بنموذج الدفع مقابل الخدمة.
+                                    </p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">متاحة لكن تختلف حسب الكانتونات
+                                        ونوع التأمين.</p>
+                                </td>
+                            </tr>
+                            <tr class="Table-Style">
+                                <td class="Table-Style Cell-Style-1 gray-background">
+                                    <p class="Table-Cells">كفاءة النظام</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">كفاءة عالية جدًا وتكاليف إدارية منخفضة
+                                        جدًا لا تتجاوز (2%).
+                                    </p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">كفاءة جيدة مع تحديات مالية متزايدة.</p>
+                                </td>
+                                <td class="Table-Style Cell-Style-1 white-background">
+                                    <p class="Table-Cells">كفاءة عالية مع تكلفة مرتفعة (نحو
+                                        11.8%
+                                        من الناتج المحلي).</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="source-2"><span class="CharOverride-1">المصدر: </span>إعداد الباحثة</div>
+                <p>يظهر الجدول رقم (5) المقارنة بين تجارب دول متقدمة في المجال الصحي مثل تايوان، وكوريا الجنوبية،
+                    وسويسرا. نلاحظ أن هذه التجارب العالمية الرائدة عكست تنوعًا من حيث التنظيم، والتمويل، ومستوى التغطية
+                    الصحية. يتضح أن جميع التجارب تعتمد بدرجات متفاوتة على مبدأ التغطية الشاملة، مع اختلاف واضح في درجة
+                    المركزية أو اللامركزية في إدارة النظام الصحي. كما يبرز أن كفاءة النظام الصحي لا ترتبط فقط بارتفاع
+                    الإنفاق، بل بفعالية الإدارة وحسن توظيف الموارد، كما في تجربة تايوان ذات التكلفة الإدارية المنخفضة.
+                    في المقابل، تواجه هذه الأنظمة رغم تقدمها تحديات مشتركة أبرزها شيخوخة السكان والضغوط المالية
+                    المتزايدة. وعلى الرغم من ذلك يمكن الاستفادة من هذه التجارب في تطوير النظام الصحي في اليمن من خلال
+                    تبني مبادئ التغطية الشاملة، وتعزيز الحوكمة، وكفاءة الإدارة الصحية.
+                </p>
+
+                <h3 class="Heading-3">4-2. الدروس المستفادة من التجارب العالمية وإمكانية تطبيقها على اليمن</h3>
+                <p>قبل الحديث عن إمكانية الاستفادة من التجارب الدولية الرائدة في تطوير النظام الصحي في اليمن، لا بد من
+                    التأكيد على أن واقع القطاع الصحي في اليمن يختلف عن واقع الدول محل البحث؛ إذ تعرضت البنية التحتية
+                    الصحية خلال سنوات الصراع إلى أضرار جسيمة شملت تدمير العديد من المرافق الصحية وخروج بعضها عن الخدمة،
+                    إلى جانب استنزاف الموارد البشرية، والمالية، والمادية للقطاع الصحي بشكل أو بآخر؛ الأمر الذي أضعف قدرة
+                    النظام الصحي على أداء وظائفه الأساسية والاستجابة للاحتياجات الصحية المتزايدة للسكان. إضافةً إلى ذلك،
+                    فإن استمرار الصراع وما يرتبط به من تحديات اقتصادية، وإدارية، وأمنية يفرض قيودًا كبيرة على جهود
+                    الإصلاح، ويحد من قدرة الدولة على توجيه الموارد اللازمة لتطوير القطاع الصحي، مما يجعل الخدمات الصحية
+                    المقدمة دون مستوى الاحتياجات الفعلية للمجتمع.</p>
+                <p>وانطلاقًا من ذلك، فإن أي جهود لإصلاح النظام الصحي في اليمن ينبغي أن تبدأ بإعادة تأهيل البنية التحتية
+                    الصحية، وتعزيز الاستقرار المؤسسي لضمان استمرارية تقديم الخدمات الأساسية، باعتبارها متطلبات أولية لا
+                    غنى عنها لإنجاح أي برنامج إصلاحي. وبعد تهيئة هذه المرتكزات، يمكن الاستفادة من التجارب الدولية
+                    الرائدة، مع مراعاة خصوصية المجتمع اليمني وإمكانات النظام الصحي واحتياجاته، بما يسهم في بناء نظام صحي
+                    أكثر كفاءة وعدالة واستدامة.
+                </p>
+                <p>وفي ضوء ذلك، يمكن تحديد أبرز جوانب الاستفادة من هذه التجارب بما يتناسب مع الواقع اليمني، وذلك من خلال
+                    جانبين رئيسيين:
+                </p>
+                <h4 class="Heading-4">1-4-2. إنشاء صندوق وطني للتأمين الصحي التكافلي</h4>
+                <p>أظهر استعراض التجارب الدولية الرائدة في إدارة النظم الصحية أن القاسم المشترك بين هذه التجارب هو تبني
+                    مبدأ التغطية الصحية الشاملة بوصفه أحد أهم الركائز التي تضمن حصول جميع أفراد المجتمع على الخدمات
+                    الصحية الأساسية ذات الجودة المناسبة، وذلك من خلال إنشاء أنظمة وطنية للتأمين الصحي تُدار بواسطة
+                    مؤسسات وطنية متخصصة تتولى تنظيم، وتمويل، وإدارة خدمات التأمين الصحي بكفاءة، بما يكفل شمول جميع
+                    السكان بالتغطية الصحية لمختلف الخدمات الصحية الأساسية والضرورية، مع توفير الدعم للفئات الأكثر ضعفًا،
+                    وكبار السن، وذوي الاحتياجات الخاصة، وغيرهم من الفئات المستحقة للحماية الاجتماعية.
+                </p>
+                <p>يُعد هذا التوجه من أبرز الدروس التي يمكن الاستفادة منها في اليمن، في ظل ما يواجهه النظام الصحي من
+                    تحديات تتمثل في محدودية الخدمات الصحية، وتضرر البنية التحتية، ونقص الكوادر والمستلزمات الطبية،
+                    وصعوبة الوصول إلى الخدمات الصحية في العديد من المناطق، فضلًا عن التفاوت الواضح في مستوى الاستفادة
+                    منها بين المحافظات والفئات السكانية، ولا سيما في المناطق الريفية والنائية والمتأثرة بالنزاع، بما في
+                    ذلك النازحون والأشخاص الذين اضطروا إلى مغادرة مناطق سكنهم الأصلية.
+                </p>
+                <p>ومع مراعاة خصوصية الواقع اليمني والظروف الاقتصادية والمالية الراهنة، التي قد تجعل من الصعب في المرحلة
+                    الحالية إنشاء نظام تأمين صحي شامل تتكفل الدولة بتمويله بالكامل، فإن من الممكن الاستفادة من هذا
+                    التوجه من خلال تبني مشروع إنشاء صندوق وطني للتأمين الصحي التكافلي، يُنفذ بصورة تدريجية عبر عدة
+                    مراحل، على النحو الآتي:
+                <ul>
+                    <li><span class="CharOverride-1">المرحلة الأولى: </span>تمتد من سنة إلى سنتين، من خلال استهداف
+                        الفئات الأكثر إمكانية وقدرة مالية، مثل: التجار ورجال الأعمال الراغبين في الاشتراك، ومؤسسات
+                        القطاع الخاص، إضافة إلى المغتربين الراغبين في توفير التغطية الصحية لأسرهم داخل اليمن. ويمول
+                        الصندوق من اشتراكات المشتركين التي تُحدد وفق شرائح الدخل، إلى جانب مساهمات الحكومة والدعم الذي
+                        يمكن أن تقدمه الجهات المانحة. وفي هذه المرحلة تقتصر التغطية التأمينية على الخدمات الصحية
+                        الأساسية، مثل: المعاينات الطبية، والعمليات الطارئة، وخدمات الولادة، وعلاج الأمراض الشائعة، بما
+                        يُسهم في مساعدة الأسر والفئات الفقيرة والمحتاجة التي لا تستطيع الحصول على الخدمة.
+                    </li>
+                    <li><span class="CharOverride-1">المرحلة الثانية: </span>يُركز فيها المشروع على إنشاء شبكة متكاملة
+                        لمقدمي الخدمات الصحية من خلال التعاقد مع المستشفيات الحكومية والخاصة، والصيدليات، والمختبرات،
+                        دون الحاجة إلى إنشاء مرافق صحية جديدة، الأمر الذي يقلل من تكاليف التنفيذ ويُسرع من بدء تقديم
+                        الخدمات. كما يمنح كل مشترك بطاقة إلكترونية أو رقمًا صحيًا موحدًا يستخدم للحصول على الخدمات
+                        الصحية في جميع المؤسسات المتعاقدة.
+                    </li>
+                    <li><span class="CharOverride-1">المرحلة الثالثة: </span>تتمثل في التطبيق الفعلي لمبدأ التكافل
+                        الاجتماعي، من خلال تصنيف المشتركين إلى فئات وفق مستويات الدخل، تشمل: فئة داعمة من ذوي الدخول
+                        المرتفعة، وفئة عادية، وفئة معفاة تضم محدودي الدخل والفئات الأكثر احتياجًا. وتمول الخدمات المقدمة
+                        للفئة الأخيرة من فائض اشتراكات الفئات القادرة، إضافة إلى مساهمات الدولة، وموارد الزكاة، والأوقاف
+                        الصحية، والتبرعات، وبذلك يتحول مبدأ «علاج من لا يملك على من يملك» إلى نظام مؤسسي مستدام يقوم على
+                        العدالة والتضامن الاجتماعي. ولتعزيز الاستدامة المالية، يمكن ربط نظام التأمين الصحي بموارد الزكاة
+                        والأوقاف، من خلال إنشاء أوقاف صحية متخصصة لتمويل علاج الأمراض المزمنة ومرتفعة التكلفة، مثل:
+                        أمراض السرطان، والفشل الكلوي، وأمراض القلب، إلى جانب تخصيص نسبة من أموال الزكاة لدعم صندوق
+                        التأمين الصحي للفئات الفقيرة، وهو ما يتوافق مع القيم الدينية والاجتماعية السائدة في المجتمع
+                        اليمني.
+                    </li>
+                </ul>
+                </p>
+                <P>ومع نجاح المشروع واستقراره خلال فترة تتراوح بين خمس وعشر سنوات، يمكن الانتقال تدريجيًا إلى تحقيق
+                    التغطية الصحية الشاملة، بحيث يحصل كل مواطن على رقم تأمين صحي موحد، ويتمتع الفقراء بالعلاج المجاني،
+                    بينما يُسهم أصحاب الدخول المرتفعة باشتراكات أكبر، مع تحمل الدولة تكاليف الأمراض ذات النفقات
+                    المرتفعة.
+                </P>
+                <P>والجدير بالذكر هنا أنه وعلى الرغم من أهمية إنشاء صندوق وطني للتأمين الصحي التكافلي، فإن نجاحه يتطلب
+                    توافر مجموعة من المقومات الأساسية، وفي مقدمتها مكافحة الفساد، وإنشاء قاعدة بيانات وطنية دقيقة
+                    للمستفيدين، وتنظيم أسعار الخدمات الصحية والأدوية، والحد من الممارسات الطبية غير المشروعة، وضمان
+                    استقلالية إدارة صندوق التأمين الصحي، وعدم توجيه موارده إلى غير الأغراض التي أُنشئ من أجلها. وتمثل
+                    هذه المتطلبات الجانب الثاني من جوانب الاستفادة المستخلصة من التجارب الدولية.
+                </P>
+
+                <h4 class="Heading-4">2-4-2. التوجه نحو حوكمة النظام الصحي</h4>
+                <p>
+                    تُعد حوكمة النظام الصحي إحدى المداخل الرئيسة لإصلاح القطاع الصحي في اليمن وتعزيز جودة خدماته، لما
+                    توفره من إطار مؤسسي قائم على مبادئ الشفافية، والمساءلة، والكفاءة، والمشاركة، وسيادة القانون، وهي
+                    المبادئ التي أثبتت التجارب الدولية نجاحها في تحسين أداء الأنظمة الصحية واستدامتها. ووفقًا لذلك، فإن
+                    تطوير حوكمة النظام الصحي في اليمن يتطلب وضع رؤية استراتيجية واضحة لإصلاح القطاع الصحي، مقرونة بخطط
+                    تنفيذية وآليات متابعة وتقييم تضمن تحقيق أهدافها بكفاءة وفاعلية. لا بد من تعزيز التنسيق والتكامل بين
+                    مختلف الجهات الفاعلة، بما يشمل وزارة الصحة، والسلطات المحلية، والقطاع الخاص، ومنظمات المجتمع المدني،
+                    بما يضمن توحيد الجهود وتكامل الأدوار في تقديم الخدمات الصحية.
+                </p>
+                <p>ومن الجوانب المهمة كذلك الاستثمار في بناء القدرات المؤسسية من خلال تأهيل القيادات والكوادر الإدارية
+                    على أساليب القيادة الحديثة، والتخطيط الاستراتيجي، وإدارة الموارد، إلى جانب ترسيخ مبادئ الشفافية في
+                    صنع القرار، وتعزيز نظم المساءلة والرقابة، ووضع مؤشرات واضحة لتقييم الأداء المؤسسي ومحاسبة الجهات
+                    المسؤولة عن تنفيذ السياسات الصحية. ينبغي توظيف التقنيات الحديثة ونظم المعلومات الصحية في إدارة وتتبع
+                    الموارد المالية والبشرية، بما يسهم في رفع كفاءة استخدام الموارد المتاحة، والحد من الهدر، وتحسين
+                    عملية اتخاذ القرار المبني على البيانات.
+                </p>
+                <p>وعلاوةً على ذلك، فإن حوكمة النظام الصحي تتطلب تبني منظور استراتيجي طويل الأمد يركز على استشراف
+                    التحديات المستقبلية، ووضع سياسات مرنة وقابلة للتكيف مع المتغيرات، بما يضمن استدامة النظام الصحي
+                    وتعزيز قدرته على مواجهة الأزمات الصحية، والكوارث، والأوبئة من خلال إعداد خطط طوارئ فعالة على
+                    المستويين الوطني والمحلي. لا بد أن ترتكز الحوكمة على تعزيز المشاركة المجتمعية في رسم السياسات الصحية
+                    وتنفيذها، وبناء شراكات فاعلة مع القطاع الخاص وشركاء التنمية لتطوير خدمات صحية مبتكرة، مع توجيه
+                    الاهتمام نحو تحقيق العدالة الصحية من خلال تقليص الفجوات في الحصول على الخدمات بين مختلف المناطق
+                    والفئات الاجتماعية، وإعطاء الأولوية للفئات الأكثر ضعفًا واحتياجًا. ومن شأن تبني هذه المرتكزات أن
+                    يسهم في بناء نظام صحي أكثر كفاءة وشفافية واستجابة، قادر على تحقيق التنمية الصحية المستدامة وتحسين
+                    جودة الخدمات الصحية في اليمن (القرشي، 2026، 203).
+                </p>
+                <p>وبناءً على ما سبق، لا تعني الاستفادة من التجارب الدولية بأن تتم عملية نقل مباشر للنماذج الصحية
+                    الناجحة، وإنما اعتبارها إطارًا مرجعيًا يمكن من خلاله استشراف المبادئ والسياسات التي أثبتت فاعليتها
+                    في تطوير النظم الصحية، مع إعادة تكييفها بما يتناسب مع الوضع القائم في المجتمع اليمني وخصوصيته
+                    السياسية، والاقتصادية، والاجتماعية.
+                </p>
+                <p>وإذا كان هذا البحث قد تناول واقع الوضع الصحي في اليمن، وسعى إلى تحديد أبرز الدروس المستفادة من
+                    التجارب الدولية الرائدة في إدارة وتطوير النظم الصحية، من خلال الوقوف على جوانب القوة التي ميزت تلك
+                    التجارب، ومواطن الضعف والتحديات التي واجهتها، فإن ذلك لا يعني أن هذه الجوانب تمثل المداخل الوحيدة
+                    الممكنة لإصلاح النظام الصحي اليمني وتحسين جودة خدماته، وإنما تم التركيز عليها في هذا المحور
+                    باعتبارها من المرتكزات الأساسية التي أثبتت التجارب الدولية فاعليتها في تعزيز كفاءة النظم الصحية
+                    وتحقيق العدالة والاستدامة.
+                </p>
+                <p>وعلاوةً علىى ذلك، فإن هذه الدروس المستفادة تمثل في مجملها منظومة متكاملة لإصلاح النظام الصحي في
+                    اليمن، لا سيما إذا تم تبنيها والعمل على تطبيقها وفق أولويات مرحلية تتناسب مع طبيعة الواقع اليمني
+                    وإمكاناته المتاحة، كونها تنطلق من الاحتياجات الفعلية للنظام الصحي، وتعكس بصورة مباشرة أبرز التحديات
+                    التي يواجهها.
+                </p>
+                <p>يظل تطوير القطاع الصحي في اليمن عملية معقدة ومتعددة الأبعاد، تتداخل فيها مجموعة من العوامل والمحددات
+                    السياسية، والاقتصادية، والاجتماعية، والبيئية، إلى جانب العوامل المرتبطة بالبنية المؤسسية، والثقافة
+                    الصحية، والموارد البشرية، والتقنيات الحديثة. ولذلك، فإن معالجة التحديات الصحية القائمة تتطلب رؤية
+                    شاملة ومتكاملة تتجاوز ما تم عرضه في هذا المحور، وتستند إلى تراكم معرفي وبحثي أوسع، وتأخذ بعين
+                    الاعتبار نتائج الدراسات والأبحاث السابقة التي تناولت مختلف جوانب إصلاح النظام الصحي. وعليه، فإن ما
+                    تم عرضه يمثل إطارًا استطلاعيًا مبدئيًا لأبرز المداخل التي يمكن توظيفها للنهوض بالقطاع الصحي وتحقيق
+                    تنمية صحية مستدامة.
+                </p>
+
+                <h2>3. النتائج والتوصيات</h2>
+                <h3 class="Heading-3">1-3. النتائج</h3>
+                <ol>
+                    <li>بينت النتائج أن الوضع الصحي في اليمن كان يعاني من تدهور وتحديات متراكمة، إلا أن الحرب والصراع
+                        المستمر منذ عام 2015م أسهما في تفاقمه بصورة حادة، وأدّيا إلى تدمير أو تضرر جزء كبير من البنية
+                        التحتية الصحية، وتعطّل العديد من المنشآت الطبية، وتراجع قدرة النظام الصحي على تقديم الخدمات
+                        الأساسية، مما أدى إلى تفاقم المعاناة الإنسانية والصحية للسكان.</li>
+                    <li>أظهرت النتائج وجود قصور واضح في البيانات والإحصاءات الصحية المتعلقة بالوضع الصحي في اليمن، حيث
+                        تعاني المنظومة الصحية من ضعف أنظمة المعلومات الصحية وعدم انتظام عمليات الرصد والتوثيق، ما يعني
+                        أن العديد من المؤشرات الصحية تعتمد على الحالات المسجلة رسميًا أو على التقديرات الإحصائية التي قد
+                        لا تعكس الحجم الحقيقي للمشكلات الصحية القائمة.</li>
+                    <li>أوضحت النتائج أن الوضع الصحي في اليمن يشهد تدهورًا ملحوظًا نتج عنه ارتفاع معدلات الوفيات وانتشار
+                        الأمراض، والأوبئة، وسوء التغذية، في ظل محدودية الموارد المالية والطبية، ونقص الأدوية،
+                        والمستلزمات، والتجهيزات الصحية اللازمة لتقديم الخدمات الصحية بصورة فعالة.</li>
+                    <li>كشفت النتائج عن وجود فجوة كبيرة بين حجم الاحتياجات الصحية المتزايدة للسكان، وبين الإمكانات
+                        المتاحة للنظام الصحي؛ الأمر الذي جعل الاستجابة المحلية غير كافية لتلبية تلك الاحتياجات، وأبرز
+                        الحاجة المستمرة إلى تدخلات إنسانية وصحية واسعة النطاق بدعم وإشراف المنظمات الدولية والشركاء
+                        الإنسانيين.</li>
+                    <li>أكدت النتائج أن المجتمع اليمني يواجه تحديات صحية مركبة ومتداخلة، يأتي في مقدمتها ارتفاع معدلات
+                        سوء التغذية، خاصة بين الأطفال والنساء، نتيجة انعدام الأمن الغذائي، وتدهور الأوضاع الاقتصادية،
+                        إلى جانب استمرار انتشار الأمراض السارية والأوبئة وما تمثله من عبء إضافي على النظام الصحي.</li>
+                    <li>أوضحت النتائج أن تجارب سويسرا، وكوريا الجنوبية، وتايوان نجحت في تطوير نظم صحية فعالة تقوم على
+                        التغطية الصحية الشاملة، والحوكمة الجيدة، والاستثمار في البنية التحتية والموارد البشرية، مما أسهم
+                        في تحقيق مؤشرات صحية متقدمة وتحسين الوصول إلى الخدمات. ومع ذلك، فقد كشفت هذه التجارب عن تحديات
+                        مستمرة تتعلق بشيخوخة السكان، واستدامة التمويل، وارتفاع تكاليف الرعاية الصحية.</li>
+                    <li>بينت النتائج أن من أبرز الدروس المستفادة من التجارب الدولية أن تحقيق التغطية الصحية الشاملة
+                        يرتكز على وجود نظام وطني للتأمين الصحي يُدار وفق مبادئ الحوكمة الرشيدة. وبالنسبة لليمن، فإن
+                        إنشاء صندوق وطني للتأمين الصحي التكافلي يُعد مدخلًا عمليًا وواقعيًا للتوسع التدريجي في التغطية
+                        الصحية، شريطة أن يقترن بإصلاحات مؤسسية تعزز الشفافية، والمساءلة، وكفاءة إدارة الموارد، بما يضمن
+                        استدامة النظام الصحي وعدالة تقديم الخدمات.</li>
+                    <li>أظهرت النتائج وجود فجوة واسعة بين التجربة اليمنية والتجارب الدولية في مجال التنمية الصحية، إذ
+                        تمكنت العديد من الدول من تحقيق مستويات متقدمة من الرفاه الصحي والسيطرة على الأمراض المعدية، في
+                        حين شهدت اليمن عودة وانتشار عدد من الأوبئة والأمراض التي تراجعت أو اختفت في العديد من الدول
+                        المتقدمة، مثل: الكوليرا، والحصبة، وحمى الضنك.</li>
+                    <li>أكدت النتائج أن ضعف النظام الصحي وتراجع قدراته المؤسسية والفنية جعلا من عملية إعادة بناء القطاع
+                        الصحي أحد المتطلبات الأساسية لإعادة الإعمار والتنمية في اليمن، باعتبار أن تحسين الوضع الصحي يمثل
+                        ركيزة أساسية لتحقيق الاستقرار الاجتماعي والاقتصادي.</li>
+                    <li>كشف البحث عن وجود إشكاليات كبيرة مرتبطة بالوعي الصحي لدى بعض فئات المجتمع، تمثلت في انتشار بعض
+                        المفاهيم والممارسات الصحية غير السليمة، وضعف الإقبال على بعض التدخلات الوقائية، بما في ذلك
+                        التطعيمات في بعض المناطق؛ الأمر الذي يؤثر سلبًا على جهود الوقاية من الأمراض ومكافحة الأوبئة.
+                    </li>
+                    <li>أظهرت النتائج أن استمرار تدهور المحددات الاجتماعية للصحة، مثل: الفقر، والنزوح، وضعف الخدمات
+                        الصحية، وغيرها، يُسهم بصورة مباشرة وغير مباشرة في تفاقم المشكلات الصحية وزيادة هشاشة الفئات
+                        السكانية الأكثر عرضة للمخاطر.</li>
+                    <li>أكدت النتائج أن تحسن الوضع الصحي في اليمن يتطلب نهجًا متكاملًا يجمع بين إعادة تأهيل النظام
+                        الصحي، وتعزيز الأمن الغذائي، ومكافحة الأمراض والأوبئة، وتحسين الوعي الصحي، وتوسيع الشراكات
+                        الوطنية والدولية بما يضمن الاستجابة الفاعلة للاحتياجات الصحية الحالية والمستقبلية.</li>
+                </ol>
+
+                <h3 class="Heading-3">2-3. التوصيات</h3>
+                <ol>
+                    <li>العمل على إعادة تأهيل البنية التحتية الصحية، وإعادة تشغيل المرافق الصحية المتضررة، وضمان
+                        استمرارية تقديم الخدمات الصحية الأساسية في جميع المحافظات، ولا سيما المناطق المتأثرة بالنزاع.
+                    </li>
+                    <li>تطوير نظام وطني متكامل للمعلومات الصحية يعتمد على جمع البيانات، وتحليلها، وتحديثها بصورة دورية،
+                        بما يوفر مؤشرات صحية دقيقة تدعم التخطيط واتخاذ القرار.</li>
+                    <li>تعزيز قدرات النظام الصحي من خلال توفير الأدوية والمستلزمات الطبية، وتأهيل الكوادر الصحية، ودعم
+                        المرافق الصحية بالموارد اللازمة، بما يسهم في الحد من الوفيات والسيطرة على الأمراض والأوبئة.</li>
+                    <li>تعزيز التنسيق والشراكة بين الحكومة، والمنظمات الإنسانية، وشركاء التنمية لتوفير استجابة صحية
+                        مستدامة تتناسب مع حجم الاحتياجات الصحية المتزايدة.</li>
+                    <li>توسيع برامج الأمن الغذائي والتغذية الوقائية والعلاجية، وتعزيز برامج مكافحة الأمراض السارية
+                        والأوبئة، مع إعطاء الأولوية للأطفال، والنساء، والفئات الأكثر هشاشة.</li>
+                    <li>إنشاء صندوق وطني للتأمين الصحي التكافلي في اليمن بصورة تدريجية، بالاستفادة من التجارب الدولية
+                        الناجحة في تحقيق التغطية الصحية الشاملة، مع ضرورة أن يُدار وفق مبادئ الحوكمة الرشيدة من خلال
+                        تعزيز الشفافية والمساءلة، وتطوير نظم إدارة الموارد والرقابة عليها، بما يضمن استدامته المالية
+                        والمؤسسية وتحقيق العدالة في الحصول على الخدمات الصحية.</li>
+                    <li>إنشاء نظام وطني للتأمين الصحي الشامل تديره هيئة وطنية متخصصة، ويستند إلى تمويل مستدام وشراكات
+                        فاعلة بين الحكومة، والقطاع الخاص، وشركاء التنمية، بما يضمن العدالة في الحصول على الخدمات الصحية.
+                    </li>
+                    <li>وضع برنامج وطني متكامل لمكافحة الأمراض والأوبئة يركز على الوقاية، والكشف المبكر، والتطعيم،
+                        والاستجابة السريعة، يستفيد من التجارب الدولية في مجال الصحة العامة.</li>
+                    <li>تنفيذ برامج وطنية مستدامة للتوعية والتثقيف الصحي تستهدف تصحيح المفاهيم والممارسات الصحية
+                        الخاطئة، وتعزيز الإقبال على التطعيمات والتدخلات الوقائية.</li>
+                    <li>تبني استراتيجية وطنية متكاملة لإصلاح النظام الصحي ترتكز على إعادة تأهيل النظام الصحي، وتعزيز
+                        الأمن الغذائي، ومكافحة الأمراض والأوبئة، وتحسين الوعي الصحي، وتوسيع الشراكات الوطنية والدولية،
+                        بما يضمن استدامة الخدمات الصحية وتحسين المؤشرات الصحية في اليمن.</li>
+                </ol>
+
+                <h2>4. الخاتمة</h2>
+                <p>تشهد اليمن تحديات صحية معقدة ومتداخلة انعكست بصورة مباشرة على كفاءة النظام الصحي وقدرته على تلبية
+                    الاحتياجات الصحية للسكان، في ظل استمرار تداعيات الحرب وتدهور الأوضاع الاقتصادية والإنسانية. لقد
+                    أسهمت هذه الظروف في تفاقم العديد من المشكلات الصحية، مثل انتشار الأمراض والأوبئة، وتزايد معدلات سوء
+                    التغذية، وتراجع مستوى الخدمات الصحية، وضعف البنية التحتية، وعدم القدرة على توفير المستلزمات الطبية
+                    اللازمة لتقديم الرعاية الصحية بصورة فعالة.
+                </p>
+                <p>وفي المقابل، تبرز العديد من التجارب الدولية الرائدة، مثل تايوان، وكوريا الجنوبية، وسويسرا، كنماذج
+                    ناجحة في بناء نظم صحية متطورة تقوم على التغطية الصحية الشاملة، وجودة الخدمات، وكفاءة الإدارة،
+                    والاستثمار المستدام في الموارد البشرية والتقنيات الصحية. تؤكد هذه التجارب على أن تطوير القطاع الصحي
+                    يتطلب رؤية استراتيجية طويلة المدى، وإرادة مؤسسية فاعلة، وموارد مالية وبشرية كافية لضمان استدامة
+                    الخدمات وتحسين المؤشرات الصحية.
+                </p>
+                <p>ومن ثم، فإن النهوض بالقطاع الصحي في اليمن يمثل ضرورة وطنية، وإنسانية، وتنموية، تتطلب تضافر الجهود
+                    المحلية، والإقليمية، والدولية لإعادة بناء النظام الصحي وتعزيز قدراته المؤسسية والفنية، بما يمكنه من
+                    تقديم خدمات صحية أكثر كفاءة وعدالة واستدامة، والإسهام في تحسين جودة الحياة، ودعم مسار التنمية
+                    والاستقرار في البلاد.
+                </p>
+
+            </div>
+        </div>
+        <div class="nested-ref">
+            <h2 class="show-references">إخفاء المراجع</h2>
+            <div class="refrences">
+                <div class="first-ref-info">
+                    <h2>المراجع</h2>
+                </div>
+                <ul>
+                    <li id="one">تحالف حماية الصحة في النزاع. (2024). اليمن: العنف ضد الرعاية الصحية أثناء النزاع. الولايات المتحدة الأمريكية.</li>
+                    <li id="two">الجمهورية اليمنية، وزارة التخطيط والتعاون الدولي، قطاع الدراسات والتوقعات الاقتصادية. (2022). سوء التغذية تهدد رأس المال البشري في اليمن. مجلة المستجدات الاقتصادية والاجتماعية في اليمن، (69)، 1–22.</li>
+                    <li id="three">الجمهورية اليمنية، وزارة التخطيط والتعاون الدولي، قطاع الدراسات والتوقعات الاقتصادية. (2023). النظام الصحي في اليمن. مجلة المستجدات الاقتصادية والاجتماعية في اليمن، (79)، 1–34.</li>
+                    <li id="four">حزام، داليا، وشائف، عبير (2023). أثر الحرب والنزاعات السياسية على مؤشرات ومحددات الصحة. شبكة المنظمات العربية غير الحكومية للتنمية.</li>
+                    <li id="five">الرباط، مها، وآخرون. (2025). واقع الصحة في شرق المتوسط بين التحديات الكبرى وآمال الإنجاز: قراءة تحليلية. الشبكة الشرق أوسطية للصحة المجتمعية (إمفنت).</li>
+                    <li id="six">السامعي، محمد. (2021). كورونا. رابطة أهلية تطلق نداء استغاثة لإنقاذ أطباء اليمن. وكالة الأناضول. متاح عبر الرابط:
+                        <a href="https://www.aa.com.tr/ar" target="_blank">
+                            <span class="Hyperlink">https://www.aa.com.tr/ar</span>
+                        </a>
+                    </li>
+                    <li id="sev">العبسي، لينا محمد. (2025). التغيرات السياسية الراهنة وعلاقتها بواقع المرأة اليمنية للفترة من (2011–2021). مجلة القانون والعلوم البينية، 4(1)، 33–52.</li>
+                    <li id="egh">عثمان، ماهر، والعشاري، عاصم. (2017). الوضع الإنساني في اليمن. مؤسسة رنين.</li>
+                    <li id="nine">عون، نورا نوري، والعبادي، سلام علي. (2025). واقع النظام الصحي في العراق: التحديات والمستويات. مجلة لارك للفلسفة واللسانيات والعلوم الاجتماعية، 17(1)، 509–534.</li>
+                    <li id="ten">غانم، نجيب (2024). تحديات القطاع الصحي في الجمهورية اليمنية: المواجهة غير المتكافئة. مركز أبعاد للدراسات والبحوث.</li>
+                    <li id="ele">القرشي، عبدالله. (2026). إطار مقترح لحوكمة النظام الصحي في اليمن كمدخل لتحسين جودة الخدمات الصحية. مجلة الأندلس للعلوم الإنسانية والاجتماعية، 13(147)، 192–214.</li>
+                    <li id="12">ليبوس، توني جون، ودوران، دنيشان (2021). قطاع الصحة في اليمن. البنك الدولي.</li>
+                    <li id="13">مكتب تنسيق الشؤون الإنسانية (2023). النظرة العامة للاحتياجات الإنسانية (اليمن).</li>
+                    <li id="14">منظمة أطباء بلا حدود (2025). تصاعد موجات سوء التغذية في اليمن.</li>
+                    <li id="15">منظمة الأمم المتحدة للطفولة (اليونيسف). (2024). تصاعد سوء التغذية الحاد في مناطق سيطرة الحكومة اليمنية مع الإبلاغ عن حالات حرجة للغاية في مناطق الساحل الغربي، متاح عبر الرابط: 
+                        <a href="https://www.unicef.org/yemen/ar" target="_blank">
+                            <span class="Hyperlink">https://www.unicef.org/yemen/ar</span>
+                        </a>
+                    </li>
+                    <li id="16">منظمة الأمم المتحدة للطفولة (اليونيسف). (2024). اللقاحات تنقذ حياة الأطفال وتحمي اقتصاد اليمن.</li>
+                    <li id="17">منظمة الأمم المتحدة للطفولة (اليونيسف). (2024). مؤشرات السكان وصحة الطفل: الملف القطري لليمن.</li>
+                    <li id="18">منظمة الأمم المتحدة للطفولة (اليونيسف). (2025). تحليل الفقر متعدد الأبعاد لدى الأسر وأبعاد الحرمان المتداخلة لدى الأطفال في اليمن 2024م.</li>
+                    <li id="19">منظمة رايتس رادار لحقوق الإنسان.(2020). النساء في مهب الحرب.</li>
+                    <li id="20">منظمة الصحة العالمية. (2024). استراتيجية التعاون القُطري بين منظمة الصحة العالمية واليمن 2025–2024. المكتب الإقليمي لشرق المتوسط، متاح عبر الرابط:
+                        <a href="https://iris.who.int/handle/10665/378304" target="_blank">
+                            <span class="Hyperlink">https://iris.who.int/handle/10665/378304</span>
+                        </a>
+                    </li>
+                    <li id="21">منظمة الصحة العالمية. (2024). طريق اليمن للقضاء على الملاريا. المكتب الإقليمي لشرق المتوسط. متاح عبر الرابط: 
+                        <a href="https://www.emro.who.int/ar/press-releases/2025-arabic/yemens-path-to-zero-malaria.html" target="_blank">
+                            <span class="Hyperlink">https://www.emro.who.int/ar/press-releases/2025-arabic/yemens-path-to-zero-malaria.html</span>
+                        </a>
+                    </li>
+                    <li id="22">مواطنة لحقوق الإنسان. (2020). هجمات أطراف النزاع على القطاع الصحي في اليمن.</li>
+                    <li id="23" class="eng">Alaeddini, F., Tavolinejad, H., & Esmailzadeh, H. (2022). Redefining the health system: A proposed updated framework of a systems approach to health. Frontiers in Public Health, 10, Article 956487.
+                        <a href="https://doi.org/10.3389/fpubh.2022.956487" target="_blank">
+                            <span class="Hyperlink">
+                                https://doi.org/10.3389/fpubh.2022.956487
+                            </span>
+                        </a>
+                    </li>
+                    <li id="24" class="eng">Boes, S., et al. (2024). Health systems in action: Switzerland (2024 ed.). World Health Organization & European Observatory on Health Systems and Policies.</li>
+                    <li id="25" class="eng">Cheng, Y. (2016, December). Health care system in Taiwan: Current problems and future challenges. National Taiwan University.</li>
+                    <li id="26" class="eng">Chung-Nyun, K., & Seok-Jun, Y. (2025). Reinforcing primary care in Korea: Policy implications, data sources, and research methods. Journal of Korean Medical Science, 40(8), e109.</li>
+                    <li id="27" class="eng">Countryeconomy.com. (2024). Yemen - Life expectancy at birth 2024. Retrieved June 3, 2026, from 
+                        <a href="https://countryeconomy.com/demography/life-expectancy/yemen" target="_blank">
+                            <span class="Hyperlink">https://countryeconomy.com/demography/life-expectancy/yemen</span>
+                        </a>
+                    </li>
+                    <li id="28" class="eng">Handbook of Taiwan’s National Health Insurance. (2022). National Health Insurance Administration, Ministry of Health and Welfare.</li>
+                    <li id="29" class="eng">Health Cluster Yemen. (2025, August). Health Cluster bulletin: July & August 2025. Health Cluster.</li>
+                    <li id="30" class="eng">Kang, M., et al. (2024, September). Sustainability and resilience in the Republic of Korea health system. CAPRI.</li>
+                    <li id="31" class="eng">Kwon, S., et al. (2015). Republic of Korea: Health system review. World Health Organization. Health Systems in Transition, 5(4).</li>
+                    <li id="32" class="eng">Maurer, M., et al. (2022, December). Sustainability and resilience in the Swiss health system. Partnership for Health System Sustainability and Resilience (PHSSR).</li>
+                    <li id="33" class="eng">Schramme, T. (2023). Health as complete well-being: The WHO definition and beyond. Public Health Ethics, 16(3), 210–218.</li>
+                    <li id="34" class="eng">Song, Y. J. (2009, May/June). The South Korean health care system. International Medical Community, 52(3).</li>
+                    <li id="35" class="eng">Switzerland’s Healthcare System: Model & Financing Explained. (2026, March). IntuitionLabs.ai.</li>
+                    <li id="36" class="eng">Tsai, F.-J. J., et al. (2024, April). Sustainability and resilience in the Taiwanese health system. The Partnership for Health System Sustainability and Resilience (PHSSR) & CAPRI.</li>
+                    <li id="37" class="eng">United Nations. (2015). Transforming our world: The 2030 Agenda for Sustainable Development (A/RES/70/1). 
+                        <a href="https://undocs.org/A/RES/70/1" target="_blank">
+                            <span class="Hyperlink">
+                                https://undocs.org/A/RES/70/1
+                            </span>
+                        </a>
+                    </li>
+                    <li id="38" class="eng">World Health Organization, UNICEF, UNFPA, World Bank Group, & United Nations DESA/Population Division. (2023). Trends in maternal mortality 2000 to 2020: Estimates by WHO, UNICEF, UNFPA, World Bank Group and the United Nations Population Division. World Health Organization.
+                        <a href="https://www.who.int/publications/i/item/9789240068759" target="_blank">
+                            <span class="Hyperlink">
+                                https://www.who.int/publications/i/item/9789240068759
+                            </span>
+                        </a>
+                    </li>
+                    <li id="39" class="eng">Wu, T.-Y., et al. (2010). An overview of the healthcare system in Taiwan. Royal College of General Practitioners.</li>
+                    <li id="40" class="eng">Yemen Online. (2026, January 12). UN reports nearly 48,000 measles and dengue cases in Yemen in 2025. Yemen Online. 
+                        <a href="https://www.yemenonline.info/public/special-reports/11383" target="_blank">
+                            <span class="Hyperlink">
+                                https://www.yemenonline.info/public/special-reports/11383
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="show-some-studies">
+            <h3 class="show-studies-h3">اقرأ أيضًا</h3>
+            <a href="{% url 'social_market_economy' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-01.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>20 مارس 2025</span>
+                        <h3>اقتصاد السوق الاجتماعي</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'agricultural_renaissance_in_yemen' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-02.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>20 مارس 2025</span>
+                        <h3>النهضة الزراعية في اليمن</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'educational_system_in_yemen' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-03.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>20 مارس 2025</span>
+                        <h3>النظام التعليمي في اليمن</h3>
+
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'judiciary_in_yemen' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-04.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>20 مارس 2025</span>
+                        <h3>القضاء في اليمن</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'jobs_in_yemen' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-05.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>20 مارس 2025</span>
+                        <h3>الوظائف في اليمن</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'hygiene_and_solid_waste_management' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-06.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>20 مارس 2025</span>
+                        <h3>النظافة وإدارة النفايات الصلبة</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'begging_phenomenon_in_yemen' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-7.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>15 يونيو 2025</span>
+                        <h3>ظاهرة التسول في اليمن</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'local_governance_in_yemen' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-8.png' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>15 يونيو 2025</span>
+                        <h3>الإدارة المحلية في اليمن</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="{% url 'effectiveness_of_the_judicial_and_oversight_system_in_yemen' %}" class="study-item">
+                <div class="study-info-show">
+                    <div class="image-card">
+                        <img src="{% static 'imgs/Journal-9.jpg' %}" alt="" class="index-img">
+                    </div>
+                    <div class="studies-text-some-info">
+                        <span>15 يونيو 2025</span>
+                        <h3>فاعلية المنظومة العدلية والرقابية في اليمن</h3>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <h2 class="show-references">إخفاء المراجع</h2>
+    <div class="refrences">
+        <div class="first-ref-info">
+            <h2>المراجع</h2>
+        </div>
+        <ul>
+            <li id="one">تحالف حماية الصحة في النزاع. (2024). اليمن: العنف ضد الرعاية الصحية أثناء النزاع. الولايات المتحدة الأمريكية.</li>
+            <li id="two">الجمهورية اليمنية، وزارة التخطيط والتعاون الدولي، قطاع الدراسات والتوقعات الاقتصادية. (2022). سوء التغذية تهدد رأس المال البشري في اليمن. مجلة المستجدات الاقتصادية والاجتماعية في اليمن، (69)، 1–22.</li>
+            <li id="three">الجمهورية اليمنية، وزارة التخطيط والتعاون الدولي، قطاع الدراسات والتوقعات الاقتصادية. (2023). النظام الصحي في اليمن. مجلة المستجدات الاقتصادية والاجتماعية في اليمن، (79)، 1–34.</li>
+            <li id="four">حزام، داليا، وشائف، عبير (2023). أثر الحرب والنزاعات السياسية على مؤشرات ومحددات الصحة. شبكة المنظمات العربية غير الحكومية للتنمية.</li>
+            <li id="five">الرباط، مها، وآخرون. (2025). واقع الصحة في شرق المتوسط بين التحديات الكبرى وآمال الإنجاز: قراءة تحليلية. الشبكة الشرق أوسطية للصحة المجتمعية (إمفنت).</li>
+            <li id="six">السامعي، محمد. (2021). كورونا. رابطة أهلية تطلق نداء استغاثة لإنقاذ أطباء اليمن. وكالة الأناضول. متاح عبر الرابط:
+                <a href="https://www.aa.com.tr/ar" target="_blank">
+                    <span class="Hyperlink">https://www.aa.com.tr/ar</span>
+                </a>
+            </li>
+            <li id="sev">العبسي، لينا محمد. (2025). التغيرات السياسية الراهنة وعلاقتها بواقع المرأة اليمنية للفترة من (2011–2021). مجلة القانون والعلوم البينية، 4(1)، 33–52.</li>
+            <li id="egh">عثمان، ماهر، والعشاري، عاصم. (2017). الوضع الإنساني في اليمن. مؤسسة رنين.</li>
+            <li id="nine">عون، نورا نوري، والعبادي، سلام علي. (2025). واقع النظام الصحي في العراق: التحديات والمستويات. مجلة لارك للفلسفة واللسانيات والعلوم الاجتماعية، 17(1)، 509–534.</li>
+            <li id="ten">غانم، نجيب (2024). تحديات القطاع الصحي في الجمهورية اليمنية: المواجهة غير المتكافئة. مركز أبعاد للدراسات والبحوث.</li>
+            <li id="ele">القرشي، عبدالله. (2026). إطار مقترح لحوكمة النظام الصحي في اليمن كمدخل لتحسين جودة الخدمات الصحية. مجلة الأندلس للعلوم الإنسانية والاجتماعية، 13(147)، 192–214.</li>
+            <li id="12">ليبوس، توني جون، ودوران، دنيشان (2021). قطاع الصحة في اليمن. البنك الدولي.</li>
+            <li id="13">مكتب تنسيق الشؤون الإنسانية (2023). النظرة العامة للاحتياجات الإنسانية (اليمن).</li>
+            <li id="14">منظمة أطباء بلا حدود (2025). تصاعد موجات سوء التغذية في اليمن.</li>
+            <li id="15">منظمة الأمم المتحدة للطفولة (اليونيسف). (2024). تصاعد سوء التغذية الحاد في مناطق سيطرة الحكومة اليمنية مع الإبلاغ عن حالات حرجة للغاية في مناطق الساحل الغربي، متاح عبر الرابط: 
+                <a href="https://www.unicef.org/yemen/ar" target="_blank">
+                    <span class="Hyperlink">https://www.unicef.org/yemen/ar</span>
+                </a>
+            </li>
+            <li id="16">منظمة الأمم المتحدة للطفولة (اليونيسف). (2024). اللقاحات تنقذ حياة الأطفال وتحمي اقتصاد اليمن.</li>
+            <li id="17">منظمة الأمم المتحدة للطفولة (اليونيسف). (2024). مؤشرات السكان وصحة الطفل: الملف القطري لليمن.</li>
+            <li id="18">منظمة الأمم المتحدة للطفولة (اليونيسف). (2025). تحليل الفقر متعدد الأبعاد لدى الأسر وأبعاد الحرمان المتداخلة لدى الأطفال في اليمن 2024م.</li>
+            <li id="19">منظمة رايتس رادار لحقوق الإنسان.(2020). النساء في مهب الحرب.</li>
+            <li id="20">منظمة الصحة العالمية. (2024). استراتيجية التعاون القُطري بين منظمة الصحة العالمية واليمن 2025–2024. المكتب الإقليمي لشرق المتوسط، متاح عبر الرابط:
+                <a href="https://iris.who.int/handle/10665/378304" target="_blank">
+                    <span class="Hyperlink">https://iris.who.int/handle/10665/378304</span>
+                </a>
+            </li>
+            <li id="21">منظمة الصحة العالمية. (2024). طريق اليمن للقضاء على الملاريا. المكتب الإقليمي لشرق المتوسط. متاح عبر الرابط: 
+                <a href="https://www.emro.who.int/ar/press-releases/2025-arabic/yemens-path-to-zero-malaria.html" target="_blank">
+                    <span class="Hyperlink">https://www.emro.who.int/ar/press-releases/2025-arabic/yemens-path-to-zero-malaria.html</span>
+                </a>
+            </li>
+            <li id="22">مواطنة لحقوق الإنسان. (2020). هجمات أطراف النزاع على القطاع الصحي في اليمن.</li>
+            <li id="23" class="eng">Alaeddini, F., Tavolinejad, H., & Esmailzadeh, H. (2022). Redefining the health system: A proposed updated framework of a systems approach to health. Frontiers in Public Health, 10, Article 956487.
+                <a href="https://doi.org/10.3389/fpubh.2022.956487" target="_blank">
+                    <span class="Hyperlink">
+                        https://doi.org/10.3389/fpubh.2022.956487
+                    </span>
+                </a>
+            </li>
+            <li id="24" class="eng">Boes, S., et al. (2024). Health systems in action: Switzerland (2024 ed.). World Health Organization & European Observatory on Health Systems and Policies.</li>
+            <li id="25" class="eng">Cheng, Y. (2016, December). Health care system in Taiwan: Current problems and future challenges. National Taiwan University.</li>
+            <li id="26" class="eng">Chung-Nyun, K., & Seok-Jun, Y. (2025). Reinforcing primary care in Korea: Policy implications, data sources, and research methods. Journal of Korean Medical Science, 40(8), e109.</li>
+            <li id="27" class="eng">Countryeconomy.com. (2024). Yemen - Life expectancy at birth 2024. Retrieved June 3, 2026, from 
+                <a href="https://countryeconomy.com/demography/life-expectancy/yemen" target="_blank">
+                    <span class="Hyperlink">https://countryeconomy.com/demography/life-expectancy/yemen</span>
+                </a>
+            </li>
+            <li id="28" class="eng">Handbook of Taiwan’s National Health Insurance. (2022). National Health Insurance Administration, Ministry of Health and Welfare.</li>
+            <li id="29" class="eng">Health Cluster Yemen. (2025, August). Health Cluster bulletin: July & August 2025. Health Cluster.</li>
+            <li id="30" class="eng">Kang, M., et al. (2024, September). Sustainability and resilience in the Republic of Korea health system. CAPRI.</li>
+            <li id="31" class="eng">Kwon, S., et al. (2015). Republic of Korea: Health system review. World Health Organization. Health Systems in Transition, 5(4).</li>
+            <li id="32" class="eng">Maurer, M., et al. (2022, December). Sustainability and resilience in the Swiss health system. Partnership for Health System Sustainability and Resilience (PHSSR).</li>
+            <li id="33" class="eng">Schramme, T. (2023). Health as complete well-being: The WHO definition and beyond. Public Health Ethics, 16(3), 210–218.</li>
+            <li id="34" class="eng">Song, Y. J. (2009, May/June). The South Korean health care system. International Medical Community, 52(3).</li>
+            <li id="35" class="eng">Switzerland’s Healthcare System: Model & Financing Explained. (2026, March). IntuitionLabs.ai.</li>
+            <li id="36" class="eng">Tsai, F.-J. J., et al. (2024, April). Sustainability and resilience in the Taiwanese health system. The Partnership for Health System Sustainability and Resilience (PHSSR) & CAPRI.</li>
+            <li id="37" class="eng">United Nations. (2015). Transforming our world: The 2030 Agenda for Sustainable Development (A/RES/70/1). 
+                <a href="https://undocs.org/A/RES/70/1" target="_blank">
+                    <span class="Hyperlink">
+                        https://undocs.org/A/RES/70/1
+                    </span>
+                </a>
+            </li>
+            <li id="38" class="eng">World Health Organization, UNICEF, UNFPA, World Bank Group, & United Nations DESA/Population Division. (2023). Trends in maternal mortality 2000 to 2020: Estimates by WHO, UNICEF, UNFPA, World Bank Group and the United Nations Population Division. World Health Organization.
+                <a href="https://www.who.int/publications/i/item/9789240068759" target="_blank">
+                    <span class="Hyperlink">
+                        https://www.who.int/publications/i/item/9789240068759
+                    </span>
+                </a>
+            </li>
+            <li id="39" class="eng">Wu, T.-Y., et al. (2010). An overview of the healthcare system in Taiwan. Royal College of General Practitioners.</li>
+            <li id="40" class="eng">Yemen Online. (2026, January 12). UN reports nearly 48,000 measles and dengue cases in Yemen in 2025. Yemen Online. 
+                <a href="https://www.yemenonline.info/public/special-reports/11383" target="_blank">
+                    <span class="Hyperlink">
+                        https://www.yemenonline.info/public/special-reports/11383
+                    </span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+</div>
+{% endblock %}
