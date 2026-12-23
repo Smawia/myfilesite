@@ -1410,6 +1410,12 @@ def infograph_detail(request, slug):
             'date': '13 ديسمبر 2026',
             'image': 'imgs/the_10_best_countries_for_work_life_balance_in_2025.webp',
         },
+        "The_Economics_of_Poverty_and_Income_Distribution": {
+            'slug': 'The_Economics_of_Poverty_and_Income_Distribution',
+            'title': 'اقتصاد الفقر وتوزيع الدخل',
+            'date': '22 ديسمبر 2026',
+            'image': 'imgs/the_economics_of_poverty_and_income_distribution.webp',
+        },
     } 
 
     detail = data.get(slug)
