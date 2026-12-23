@@ -1416,6 +1416,12 @@ def infograph_detail(request, slug):
             'date': '22 ديسمبر 2026',
             'image': 'imgs/the_economics_of_poverty_and_income_distribution.webp',
         },
+        "Summary_of_the_Institutions_Book": {
+            'slug': 'Summary_of_the_Institutions_Book',
+            'title': 'خلاصة كتاب: المؤسسات (Institutions)',
+            'date': '23 ديسمبر 2026',
+            'image': 'imgs/summary_of_the_institutions_book.webp',
+        },
     } 
 
     detail = data.get(slug)

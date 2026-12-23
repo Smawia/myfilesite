@@ -1,6 +1,13 @@
 [   
     
     {
+        "title": "خلاصة كتاب: المؤسسات (Institutions)",
+        "slug": "Summary_of_the_Institutions_Book",
+        "image": "imgs/summary_of_the_institutions_book.webp",
+        "category": "economy_and_development",
+        "date": "23 ديسمبر 2026"
+    },
+    {
         "title": "اقتصاد الفقر وتوزيع الدخل",
         "slug": "The_Economics_of_Poverty_and_Income_Distribution",
         "image": "imgs/the_economics_of_poverty_and_income_distribution.webp",
