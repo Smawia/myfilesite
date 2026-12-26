@@ -76,6 +76,7 @@ urlpatterns = [
     path('journals/osus/articles/UrbanPlanningInYemenInLightofGlobalExperiences',views.urban_planning_in_yemen_in_light_of_global_experiences ,name='urban_planning_in_yemen_in_light_of_global_experiences'),
     path('journals/osus/articles/ElectronicPaymentSystemsAndFinancialDevelopmentInYemen',views.electronic_payment_systems_and_financial_development_in_yemen ,name='electronic_payment_systems_and_financial_development_in_yemen'),
     path('journals/osus/articles/HealthSituationInYemen',views.health_situation_in_yemen ,name='health_situation_in_yemen'),
+    path('journals/osus/articles/RoleOfIntegrationBetweenGovernanceAndSustainableDevelopment',views.role_of_integration_between_governance_and_sustainable_development ,name='role_of_integration_between_governance_and_sustainable_development'),
 
     # new studies
     path('articles/CurrentEconomicSituation',views.current_economic_situation,name='current_economic_situation'),

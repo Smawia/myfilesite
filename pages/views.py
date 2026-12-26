@@ -1490,6 +1490,7 @@ def journal_studies(request):
     issue_seven = [
         {'subject': 'أنظمة الدفع الإلكتروني والتطور المالي في اليمن', 'url': 'ElectronicPaymentSystemsAndFinancialDevelopmentInYemen', 'image': 'imgs/yemen_digital_payment_growth-index.jpg', 'date': '1 ديسمبر 2026'}, 
         {'subject': 'الوضع الصحي في اليمن', 'url': 'HealthSituationInYemen', 'image': 'imgs/health_situation_in_yemen-index.jpg', 'date': '1 ديسمبر 2026'}, 
+        {'subject': 'دور التكامل بين الحوكمة والتنمية المستدامة في تعزيز كفاءة الأداء المؤسسي في اليمن', 'url': 'RoleOfIntegrationBetweenGovernanceAndSustainableDevelopment', 'image': 'imgs/role_of_integration_between_governance-index.jpg', 'date': '1 ديسمبر 2026'}, 
     ]
     
 
@@ -1609,6 +1610,9 @@ def electronic_payment_systems_and_financial_development_in_yemen(request):
 
 def health_situation_in_yemen(request):
     return render(request, 'pages/health_situation_in_yemen.html')
+
+def role_of_integration_between_governance_and_sustainable_development(request):
+    return render(request, 'pages/role_of_integration_between_governance_and_sustainable_development.html')
 
 def motion_graphics(request):
     content_type = request.GET.get("type", "all")
